@@ -2,7 +2,7 @@
 
 Last updated: 2026-05-23
 
-Legend: PASS = link to job, â€” = not yet tested, FAIL = link to failed job
+Legend: PASS = link to job, â€” = not yet tested
 
 ## Vanilla Non-Interactive (NI)
 
@@ -23,20 +23,20 @@ Legend: PASS = link to job, â€” = not yet tested, FAIL = link to failed job
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| claude-code | — | — | — |
-| codex | — | — | — |
-| pi | — | — | — |
-| gemini-cli | — | — | — |
-| hermes | — | — | — |
-| cursor-cli | — | — | — |
-| copilot-cli | — | — | — |
-| opencode | — | — | — |
+| claude-code | â€” | â€” | â€” |
+| codex | â€” | â€” | â€” |
+| pi | â€” | â€” | â€” |
+| gemini-cli | â€” | â€” | â€” |
+| hermes | â€” | â€” | â€” |
+| cursor-cli | â€” | â€” | â€” |
+| copilot-cli | â€” | â€” | â€” |
+| opencode | â€” | â€” | â€” |
 
 ### claude-sonnet-4-6 (Anthropic)
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| claude-code | â€” | â€” | â€” |
+| claude-code | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26284163957/job/77367998226) | â€” | â€” |
 | codex | â€” | â€” | â€” |
 | pi | â€” | â€” | â€” |
 | gemini-cli | â€” | â€” | â€” |
@@ -50,7 +50,7 @@ Legend: PASS = link to job, â€” = not yet tested, FAIL = link to failed job
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
 | claude-code | â€” | â€” | â€” |
-| codex | â€” | â€” | â€” |
+| codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26333082111/job/77522487510) | â€” | â€” |
 | pi | â€” | â€” | â€” |
 | gemini-cli | â€” | â€” | â€” |
 | hermes | â€” | â€” | â€” |
@@ -62,7 +62,7 @@ Legend: PASS = link to job, â€” = not yet tested, FAIL = link to failed job
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| claude-code | â€” | â€” | â€” |
+| claude-code | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26284163957/job/77367998185) | â€” | â€” |
 | codex | â€” | â€” | â€” |
 | pi | â€” | â€” | â€” |
 | gemini-cli | â€” | â€” | â€” |
@@ -90,14 +90,14 @@ Legend: PASS = link to job, â€” = not yet tested, FAIL = link to failed job
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| claude-code | — | — | — |
-| codex | — | — | — |
-| pi | — | — | — |
-| gemini-cli | — | — | — |
-| hermes | — | — | — |
-| cursor-cli | — | — | — |
-| copilot-cli | — | — | — |
-| opencode | — | — | — |
+| claude-code | â€” | â€” | â€” |
+| codex | â€” | â€” | â€” |
+| pi | â€” | â€” | â€” |
+| gemini-cli | â€” | â€” | â€” |
+| hermes | â€” | â€” | â€” |
+| cursor-cli | â€” | â€” | â€” |
+| copilot-cli | â€” | â€” | â€” |
+| opencode | â€” | â€” | â€” |
 
 ### claude-sonnet-4-6 (Anthropic)
 
@@ -144,8 +144,8 @@ Legend: PASS = link to job, â€” = not yet tested, FAIL = link to failed job
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| claude-code | â€” | â€” | â€” |
-| codex | â€” | â€” | â€” |
+| claude-code | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26284163957/job/77367998129) | â€” | â€” |
+| codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26284163957/job/77367998055) | â€” | â€” |
 | pi | â€” | â€” | â€” |
 | gemini-cli | â€” | â€” | â€” |
 | hermes | â€” | â€” | â€” |
@@ -157,14 +157,14 @@ Legend: PASS = link to job, â€” = not yet tested, FAIL = link to failed job
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| claude-code | — | — | — |
-| codex | — | — | — |
-| pi | — | — | — |
-| gemini-cli | — | — | — |
-| hermes | — | — | — |
-| cursor-cli | — | — | — |
-| copilot-cli | — | — | — |
-| opencode | — | — | — |
+| claude-code | â€” | â€” | â€” |
+| codex | â€” | â€” | â€” |
+| pi | â€” | â€” | â€” |
+| gemini-cli | â€” | â€” | â€” |
+| hermes | â€” | â€” | â€” |
+| cursor-cli | â€” | â€” | â€” |
+| copilot-cli | â€” | â€” | â€” |
+| opencode | â€” | â€” | â€” |
 
 ### claude-sonnet-4-6 (Anthropic)
 
@@ -224,14 +224,14 @@ Legend: PASS = link to job, â€” = not yet tested, FAIL = link to failed job
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| claude-code | — | — | — |
-| codex | — | — | — |
-| pi | — | — | — |
-| gemini-cli | — | — | — |
-| hermes | — | — | — |
-| cursor-cli | — | — | — |
-| copilot-cli | — | — | — |
-| opencode | — | — | — |
+| claude-code | â€” | â€” | â€” |
+| codex | â€” | â€” | â€” |
+| pi | â€” | â€” | â€” |
+| gemini-cli | â€” | â€” | â€” |
+| hermes | â€” | â€” | â€” |
+| cursor-cli | â€” | â€” | â€” |
+| copilot-cli | â€” | â€” | â€” |
+| opencode | â€” | â€” | â€” |
 
 ### claude-sonnet-4-6 (Anthropic)
 
@@ -279,7 +279,7 @@ Legend: PASS = link to job, â€” = not yet tested, FAIL = link to failed job
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
 | claude-code | â€” | â€” | â€” |
-| codex | â€” | â€” | â€” |
+| codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26284163957/job/77367998307) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26284167851/job/77368221833) | â€” |
 | pi | â€” | â€” | â€” |
 | gemini-cli | â€” | â€” | â€” |
 | hermes | â€” | â€” | â€” |
@@ -291,14 +291,14 @@ Legend: PASS = link to job, â€” = not yet tested, FAIL = link to failed job
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| claude-code | — | — | — |
-| codex | — | — | — |
-| pi | — | — | — |
-| gemini-cli | — | — | — |
-| hermes | — | — | — |
-| cursor-cli | — | — | — |
-| copilot-cli | — | — | — |
-| opencode | — | — | — |
+| claude-code | â€” | â€” | â€” |
+| codex | â€” | â€” | â€” |
+| pi | â€” | â€” | â€” |
+| gemini-cli | â€” | â€” | â€” |
+| hermes | â€” | â€” | â€” |
+| cursor-cli | â€” | â€” | â€” |
+| copilot-cli | â€” | â€” | â€” |
+| opencode | â€” | â€” | â€” |
 
 ### claude-sonnet-4-6 (Anthropic)
 
@@ -358,14 +358,14 @@ Legend: PASS = link to job, â€” = not yet tested, FAIL = link to failed job
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| claude-code | — | — | — |
-| codex | — | — | — |
-| pi | — | — | — |
-| gemini-cli | — | — | — |
-| hermes | — | — | — |
-| cursor-cli | — | — | — |
-| copilot-cli | — | — | — |
-| opencode | — | — | — |
+| claude-code | â€” | â€” | â€” |
+| codex | â€” | â€” | â€” |
+| pi | â€” | â€” | â€” |
+| gemini-cli | â€” | â€” | â€” |
+| hermes | â€” | â€” | â€” |
+| cursor-cli | â€” | â€” | â€” |
+| copilot-cli | â€” | â€” | â€” |
+| opencode | â€” | â€” | â€” |
 
 ### claude-sonnet-4-6 (Anthropic)
 
@@ -425,14 +425,14 @@ Legend: PASS = link to job, â€” = not yet tested, FAIL = link to failed job
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| claude-code | — | — | — |
-| codex | — | — | — |
-| pi | — | — | — |
-| gemini-cli | — | — | — |
-| hermes | — | — | — |
-| cursor-cli | — | — | — |
-| copilot-cli | — | — | — |
-| opencode | — | — | — |
+| claude-code | â€” | â€” | â€” |
+| codex | â€” | â€” | â€” |
+| pi | â€” | â€” | â€” |
+| gemini-cli | â€” | â€” | â€” |
+| hermes | â€” | â€” | â€” |
+| cursor-cli | â€” | â€” | â€” |
+| copilot-cli | â€” | â€” | â€” |
+| opencode | â€” | â€” | â€” |
 
 ### claude-sonnet-4-6 (Anthropic)
 
@@ -492,14 +492,14 @@ Legend: PASS = link to job, â€” = not yet tested, FAIL = link to failed job
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| claude-code | — | — | — |
-| codex | — | — | — |
-| pi | — | — | — |
-| gemini-cli | — | — | — |
-| hermes | — | — | — |
-| cursor-cli | — | — | — |
-| copilot-cli | — | — | — |
-| opencode | — | — | — |
+| claude-code | â€” | â€” | â€” |
+| codex | â€” | â€” | â€” |
+| pi | â€” | â€” | â€” |
+| gemini-cli | â€” | â€” | â€” |
+| hermes | â€” | â€” | â€” |
+| cursor-cli | â€” | â€” | â€” |
+| copilot-cli | â€” | â€” | â€” |
+| opencode | â€” | â€” | â€” |
 
 ### claude-sonnet-4-6 (Anthropic)
 
@@ -553,5 +553,5 @@ Legend: PASS = link to job, â€” = not yet tested, FAIL = link to failed job
 | `2a158d9` | Transport-mux: add tool-call support to openAiChatStreamResponse |
 | `2dc3cb4` | CI: remove agent skill dirs from workspace before live-stack tests |
 | `3a7a61c` | Launch: fix .cmd-to-.js resolution with %dp0% substitution |
-| `a1f05e7` | Launch: resolve command path before pty.spawn in BI mode |
 | `17463c1` | Launch: resolve wrapper scripts on macOS/Linux for node-pty spawn |
+| `3ed3a18` | CI: add gpt-5.4-mini model key to live-stack matrix |
