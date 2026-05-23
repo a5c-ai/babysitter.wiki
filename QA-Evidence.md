@@ -63,7 +63,7 @@ Legend: PASS = link to job, — = not yet tested
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
 | claude-code | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26338908808/job/77537549333) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26339135449/job/77538154566) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26339136026/job/77538329355) |
-| codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26338908808/job/77537549340) | — | — |
+| codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26338908808/job/77537549340) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26339135449/job/77538154564) | — |
 | pi | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26338908808/job/77537549330) | — | — |
 | gemini-cli | — | — | — |
 | hermes | — | — | — |
