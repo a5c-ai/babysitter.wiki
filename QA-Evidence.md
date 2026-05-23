@@ -127,6 +127,32 @@ Legend: PASS = link to job, — = not yet tested, FAIL = link to failed job
 | copilot-cli | — | — | — |
 | opencode | — | — | — |
 
+### claude-sonnet-4-6 (Anthropic)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| claude-code | — | — | — |
+| codex | — | — | — |
+| pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
+
+### gemini-3.5-flash (Google)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| claude-code | — | — | — |
+| codex | — | — | — |
+| pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
+
 ### Kimi-K2.6 (Azure Foundry)
 
 | Agent | Ubuntu | macOS | Windows |
@@ -143,6 +169,32 @@ Legend: PASS = link to job, — = not yet tested, FAIL = link to failed job
 ## BP/Predefined — Bridged-Hooks
 
 ### gpt-5.5 (Azure Foundry)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| claude-code | — | — | — |
+| codex | — | — | — |
+| pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
+
+### claude-sonnet-4-6 (Anthropic)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| claude-code | — | — | — |
+| codex | — | — | — |
+| pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
+
+### gemini-3.5-flash (Google)
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
@@ -183,6 +235,32 @@ Legend: PASS = link to job, — = not yet tested, FAIL = link to failed job
 | copilot-cli | — | — | — |
 | opencode | — | — | — |
 
+### claude-sonnet-4-6 (Anthropic)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| claude-code | — | — | — |
+| codex | — | — | — |
+| pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
+
+### gemini-3.5-flash (Google)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| claude-code | — | — | — |
+| codex | — | — | — |
+| pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
+
 ### Kimi-K2.6 (Azure Foundry)
 
 | Agent | Ubuntu | macOS | Windows |
@@ -199,6 +277,32 @@ Legend: PASS = link to job, — = not yet tested, FAIL = link to failed job
 ## BP/Create — Bridged-Hooks
 
 ### gpt-5.5 (Azure Foundry)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| claude-code | — | — | — |
+| codex | — | — | — |
+| pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
+
+### claude-sonnet-4-6 (Anthropic)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| claude-code | — | — | — |
+| codex | — | — | — |
+| pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
+
+### gemini-3.5-flash (Google)
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
@@ -239,6 +343,32 @@ Legend: PASS = link to job, — = not yet tested, FAIL = link to failed job
 | copilot-cli | — | — | — |
 | opencode | — | — | — |
 
+### claude-sonnet-4-6 (Anthropic)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| claude-code | — | — | — |
+| codex | — | — | — |
+| pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
+
+### gemini-3.5-flash (Google)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| claude-code | — | — | — |
+| codex | — | — | — |
+| pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
+
 ### Kimi-K2.6 (Azure Foundry)
 
 | Agent | Ubuntu | macOS | Windows |
@@ -255,6 +385,32 @@ Legend: PASS = link to job, — = not yet tested, FAIL = link to failed job
 ## BP/Resume — Bridged-Hooks
 
 ### gpt-5.5 (Azure Foundry)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| claude-code | — | — | — |
+| codex | — | — | — |
+| pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
+
+### claude-sonnet-4-6 (Anthropic)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| claude-code | — | — | — |
+| codex | — | — | — |
+| pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
+
+### gemini-3.5-flash (Google)
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
