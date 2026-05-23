@@ -131,7 +131,7 @@ Legend: PASS = link to job, — = not yet tested
 |---|---|---|---|
 | claude-code | — | — | — |
 | codex | — | — | — |
-| pi | — | — | — |
+| pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26339041704/job/77537890505) | — | — |
 | gemini-cli | — | — | — |
 | hermes | — | — | — |
 | cursor-cli | — | — | — |
