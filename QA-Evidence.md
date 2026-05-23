@@ -92,7 +92,47 @@ Last updated: 2026-05-23
 |---|---|---|---|
 | pi | — | — | — |
 
-## BP/Predefined
+## BP/Predefined — Interactive
+
+### gpt-5.5 (Azure Foundry)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| claude-code | — | — | — |
+| codex | — | — | — |
+| pi | — | — | — |
+
+## BP/Predefined — Bridged-Hooks
+
+### gpt-5.5 (Azure Foundry)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| claude-code | — | — | — |
+| codex | — | — | — |
+| pi | — | — | — |
+
+## BP/Create — Interactive
+
+### gpt-5.5 (Azure Foundry)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| claude-code | — | — | — |
+| codex | — | — | — |
+| pi | — | — | — |
+
+## BP/Create — Bridged-Hooks
+
+### gpt-5.5 (Azure Foundry)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| claude-code | — | — | — |
+| codex | — | — | — |
+| pi | — | — | — |
+
+## BP/Resume — Interactive
 
 ### gpt-5.5 (Azure Foundry)
 
@@ -101,16 +141,7 @@ Last updated: 2026-05-23
 | claude-code | — | — | — |
 | codex | — | — | — |
 
-## BP/Create
-
-### gpt-5.5 (Azure Foundry)
-
-| Agent | Ubuntu | macOS | Windows |
-|---|---|---|---|
-| claude-code | — | — | — |
-| codex | — | — | — |
-
-## BP/Resume
+## BP/Resume — Bridged-Hooks
 
 ### gpt-5.5 (Azure Foundry)
 
