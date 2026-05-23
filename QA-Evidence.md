@@ -19,6 +19,19 @@ Legend: PASS = link to job, â€” = not yet tested, FAIL = link to failed job
 | copilot-cli | â€” | â€” | â€” |
 | opencode | â€” | â€” | â€” |
 
+### gpt-5.4-mini (Azure Foundry)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| claude-code | — | — | — |
+| codex | — | — | — |
+| pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
+
 ### claude-sonnet-4-6 (Anthropic)
 
 | Agent | Ubuntu | macOS | Windows |
@@ -72,6 +85,19 @@ Legend: PASS = link to job, â€” = not yet tested, FAIL = link to failed job
 | cursor-cli | â€” | â€” | â€” |
 | copilot-cli | â€” | â€” | â€” |
 | opencode | â€” | â€” | â€” |
+
+### gpt-5.4-mini (Azure Foundry)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| claude-code | — | — | — |
+| codex | — | — | — |
+| pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
 
 ### claude-sonnet-4-6 (Anthropic)
 
@@ -127,6 +153,19 @@ Legend: PASS = link to job, â€” = not yet tested, FAIL = link to failed job
 | copilot-cli | â€” | â€” | â€” |
 | opencode | â€” | â€” | â€” |
 
+### gpt-5.4-mini (Azure Foundry)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| claude-code | — | — | — |
+| codex | — | — | — |
+| pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
+
 ### claude-sonnet-4-6 (Anthropic)
 
 | Agent | Ubuntu | macOS | Windows |
@@ -180,6 +219,19 @@ Legend: PASS = link to job, â€” = not yet tested, FAIL = link to failed job
 | cursor-cli | â€” | â€” | â€” |
 | copilot-cli | â€” | â€” | â€” |
 | opencode | â€” | â€” | â€” |
+
+### gpt-5.4-mini (Azure Foundry)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| claude-code | — | — | — |
+| codex | — | — | — |
+| pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
 
 ### claude-sonnet-4-6 (Anthropic)
 
@@ -235,6 +287,19 @@ Legend: PASS = link to job, â€” = not yet tested, FAIL = link to failed job
 | copilot-cli | â€” | â€” | â€” |
 | opencode | â€” | â€” | â€” |
 
+### gpt-5.4-mini (Azure Foundry)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| claude-code | — | — | — |
+| codex | — | — | — |
+| pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
+
 ### claude-sonnet-4-6 (Anthropic)
 
 | Agent | Ubuntu | macOS | Windows |
@@ -288,6 +353,19 @@ Legend: PASS = link to job, â€” = not yet tested, FAIL = link to failed job
 | cursor-cli | â€” | â€” | â€” |
 | copilot-cli | â€” | â€” | â€” |
 | opencode | â€” | â€” | â€” |
+
+### gpt-5.4-mini (Azure Foundry)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| claude-code | — | — | — |
+| codex | — | — | — |
+| pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
 
 ### claude-sonnet-4-6 (Anthropic)
 
@@ -343,6 +421,19 @@ Legend: PASS = link to job, â€” = not yet tested, FAIL = link to failed job
 | copilot-cli | â€” | â€” | â€” |
 | opencode | â€” | â€” | â€” |
 
+### gpt-5.4-mini (Azure Foundry)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| claude-code | — | — | — |
+| codex | — | — | — |
+| pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
+
 ### claude-sonnet-4-6 (Anthropic)
 
 | Agent | Ubuntu | macOS | Windows |
@@ -396,6 +487,19 @@ Legend: PASS = link to job, â€” = not yet tested, FAIL = link to failed job
 | cursor-cli | â€” | â€” | â€” |
 | copilot-cli | â€” | â€” | â€” |
 | opencode | â€” | â€” | â€” |
+
+### gpt-5.4-mini (Azure Foundry)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| claude-code | — | — | — |
+| codex | — | — | — |
+| pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
 
 ### claude-sonnet-4-6 (Anthropic)
 
