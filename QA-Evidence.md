@@ -2,6 +2,8 @@
 
 Last updated: 2026-05-23
 
+Legend: PASS = link to job, — = not yet tested, FAIL = link to failed job
+
 ## Vanilla Non-Interactive (NI)
 
 ### gpt-5.5 (Azure Foundry)
@@ -78,19 +80,37 @@ Last updated: 2026-05-23
 | claude-code | — | — | — |
 | codex | — | — | — |
 | pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
 
 ### gemini-3.5-flash (Google)
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
+| claude-code | — | — | — |
 | codex | — | — | — |
 | pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
 
 ### Kimi-K2.6 (Azure Foundry)
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
+| claude-code | — | — | — |
+| codex | — | — | — |
 | pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
 
 ## BP/Predefined — Interactive
 
@@ -101,12 +121,24 @@ Last updated: 2026-05-23
 | claude-code | — | — | — |
 | codex | — | — | — |
 | pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
 
 ### Kimi-K2.6 (Azure Foundry)
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
+| claude-code | — | — | — |
+| codex | — | — | — |
 | pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
 
 ## BP/Predefined — Bridged-Hooks
 
@@ -117,12 +149,24 @@ Last updated: 2026-05-23
 | claude-code | — | — | — |
 | codex | — | — | — |
 | pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
 
 ### Kimi-K2.6 (Azure Foundry)
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
+| claude-code | — | — | — |
+| codex | — | — | — |
 | pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
 
 ## BP/Create — Interactive
 
@@ -133,12 +177,24 @@ Last updated: 2026-05-23
 | claude-code | — | — | — |
 | codex | — | — | — |
 | pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
 
 ### Kimi-K2.6 (Azure Foundry)
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
+| claude-code | — | — | — |
+| codex | — | — | — |
 | pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
 
 ## BP/Create — Bridged-Hooks
 
@@ -149,12 +205,24 @@ Last updated: 2026-05-23
 | claude-code | — | — | — |
 | codex | — | — | — |
 | pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
 
 ### Kimi-K2.6 (Azure Foundry)
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
+| claude-code | — | — | — |
+| codex | — | — | — |
 | pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
 
 ## BP/Resume — Interactive
 
@@ -164,12 +232,25 @@ Last updated: 2026-05-23
 |---|---|---|---|
 | claude-code | — | — | — |
 | codex | — | — | — |
+| pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
 
 ### Kimi-K2.6 (Azure Foundry)
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
+| claude-code | — | — | — |
+| codex | — | — | — |
 | pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
 
 ## BP/Resume — Bridged-Hooks
 
@@ -179,12 +260,25 @@ Last updated: 2026-05-23
 |---|---|---|---|
 | claude-code | — | — | — |
 | codex | — | — | — |
+| pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
 
 ### Kimi-K2.6 (Azure Foundry)
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
+| claude-code | — | — | — |
+| codex | — | — | — |
 | pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
 
 ---
 
@@ -200,3 +294,4 @@ Last updated: 2026-05-23
 | `2dc3cb4` | CI: remove agent skill dirs from workspace before live-stack tests |
 | `3a7a61c` | Launch: fix .cmd-to-.js resolution with %dp0% substitution |
 | `a1f05e7` | Launch: resolve command path before pty.spawn in BI mode |
+| `17463c1` | Launch: resolve wrapper scripts on macOS/Linux for node-pty spawn |
