@@ -102,6 +102,12 @@ Last updated: 2026-05-23
 | codex | — | — | — |
 | pi | — | — | — |
 
+### Kimi-K2.6 (Azure Foundry)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| pi | — | — | — |
+
 ## BP/Predefined — Bridged-Hooks
 
 ### gpt-5.5 (Azure Foundry)
@@ -110,6 +116,12 @@ Last updated: 2026-05-23
 |---|---|---|---|
 | claude-code | — | — | — |
 | codex | — | — | — |
+| pi | — | — | — |
+
+### Kimi-K2.6 (Azure Foundry)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
 | pi | — | — | — |
 
 ## BP/Create — Interactive
@@ -122,6 +134,12 @@ Last updated: 2026-05-23
 | codex | — | — | — |
 | pi | — | — | — |
 
+### Kimi-K2.6 (Azure Foundry)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| pi | — | — | — |
+
 ## BP/Create — Bridged-Hooks
 
 ### gpt-5.5 (Azure Foundry)
@@ -130,6 +148,12 @@ Last updated: 2026-05-23
 |---|---|---|---|
 | claude-code | — | — | — |
 | codex | — | — | — |
+| pi | — | — | — |
+
+### Kimi-K2.6 (Azure Foundry)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
 | pi | — | — | — |
 
 ## BP/Resume — Interactive
@@ -141,6 +165,12 @@ Last updated: 2026-05-23
 | claude-code | — | — | — |
 | codex | — | — | — |
 
+### Kimi-K2.6 (Azure Foundry)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| pi | — | — | — |
+
 ## BP/Resume — Bridged-Hooks
 
 ### gpt-5.5 (Azure Foundry)
@@ -149,6 +179,12 @@ Last updated: 2026-05-23
 |---|---|---|---|
 | claude-code | — | — | — |
 | codex | — | — | — |
+
+### Kimi-K2.6 (Azure Foundry)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| pi | — | — | — |
 
 ---
 
