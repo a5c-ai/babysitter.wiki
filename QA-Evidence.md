@@ -10,18 +10,51 @@ Last updated: 2026-05-23
 |---|---|---|---|
 | claude-code | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26333451776/job/77523436097) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26333849797/job/77524432950) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26334086850/job/77525255738) |
 | codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26333451776/job/77523436106) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26333849797/job/77524432955) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26334086850/job/77525255739) |
+| pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
+
+### claude-sonnet-4-6 (Anthropic)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| claude-code | — | — | — |
+| codex | — | — | — |
+| pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
 
 ### gemini-3.5-flash (Google)
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
+| claude-code | — | — | — |
 | codex | — | — | — |
+| pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
 
 ### Kimi-K2.6 (Azure Foundry)
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
+| claude-code | — | — | — |
+| codex | — | — | — |
 | pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
 
 ## Vanilla Bridged-Interactive (BI)
 
@@ -29,20 +62,62 @@ Last updated: 2026-05-23
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| claude-code | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26334429924/job/77525908934) | pending | pending |
-| codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26334429924/job/77525908940) | pending | pending |
+| claude-code | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26334429924/job/77525908934) | — | — |
+| codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26334429924/job/77525908940) | — | — |
+| pi | — | — | — |
+| gemini-cli | — | — | — |
+| hermes | — | — | — |
+| cursor-cli | — | — | — |
+| copilot-cli | — | — | — |
+| opencode | — | — | — |
+
+### claude-sonnet-4-6 (Anthropic)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| claude-code | — | — | — |
+| codex | — | — | — |
+| pi | — | — | — |
+
+### gemini-3.5-flash (Google)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| codex | — | — | — |
+| pi | — | — | — |
+
+### Kimi-K2.6 (Azure Foundry)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| pi | — | — | — |
 
 ## BP/Predefined
 
-Not yet tested in this cycle.
+### gpt-5.5 (Azure Foundry)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| claude-code | — | — | — |
+| codex | — | — | — |
 
 ## BP/Create
 
-Not yet tested in this cycle.
+### gpt-5.5 (Azure Foundry)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| claude-code | — | — | — |
+| codex | — | — | — |
 
 ## BP/Resume
 
-Not yet tested in this cycle.
+### gpt-5.5 (Azure Foundry)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| claude-code | — | — | — |
+| codex | — | — | — |
 
 ---
 
