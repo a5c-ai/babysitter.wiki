@@ -197,7 +197,7 @@ Legend: PASS = link to job, — = not yet tested
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
 | claude-code | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26342863857/job/77548059649) | — | — |
-| codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26368525486/job/77616629960) | — | — |
+| codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26368525486/job/77616629960) | — | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26369727160/job/77620109348) |
 | pi | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26344027308/job/77551060008) | — | — |
 | gemini-cli | — | — | — |
 | hermes | — | — | — |
@@ -331,7 +331,7 @@ Legend: PASS = link to job, — = not yet tested
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
 | claude-code | — | — | — |
-| codex | — | — | — |
+| codex | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26369726607/job/77619881610) | — | — |
 | pi | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26343535852/job/77549820380) | — | — |
 | gemini-cli | — | — | — |
 | hermes | — | — | — |
@@ -465,7 +465,7 @@ Legend: PASS = link to job, — = not yet tested
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
 | claude-code | — | — | — |
-| codex | — | — | — |
+| codex | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26369726607/job/77619881615) | — | — |
 | pi | — | — | — |
 | gemini-cli | — | — | — |
 | hermes | — | — | — |
