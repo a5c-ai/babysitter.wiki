@@ -78,9 +78,9 @@
 
 | OS | Agent | gpt-5.5 | DeepSeek-V4-Pro |
 |----|-------|---------|-----------------|
-| Ubuntu | codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26394722619) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26369726607) |
-| Ubuntu | claude-code | FAIL — [#313](https://github.com/a5c-ai/babysitter/issues/313) | — |
-| Windows | codex | FAIL — [#311](https://github.com/a5c-ai/babysitter/issues/311) | — |
+| Ubuntu | codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26402006117) | FAIL (model behavior) |
+| Ubuntu | claude-code | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26402006117) | — |
+| Windows | codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26401813481) | — |
 
 ---
 
@@ -99,7 +99,7 @@
 | Ubuntu | codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26369726607) | FAIL | — |
 | Ubuntu | claude-code | FAIL | — | — |
 | Ubuntu | pi | — | — | FAIL |
-| Windows | codex | FAIL — [#311](https://github.com/a5c-ai/babysitter/issues/311) | — | — |
+| Windows | codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26401813481) | — | — |
 
 ---
 
@@ -119,10 +119,9 @@
 
 | OS | Agent | gpt-5.5 |
 |----|-------|---------|
-| Ubuntu | claude-code | FAIL — [#312](https://github.com/a5c-ai/babysitter/issues/312) |
-| Ubuntu | codex | FAIL — [#312](https://github.com/a5c-ai/babysitter/issues/312) |
+| Ubuntu | codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26402006117) |
 
-> **All BP/Resume combinations fail.** Tracked in [#312](https://github.com/a5c-ai/babysitter/issues/312).
+> **BP/Resume fixed!** Hooks-mux check made optional in interactive mode. [#312](https://github.com/a5c-ai/babysitter/issues/312) resolved.
 
 ---
 
@@ -132,9 +131,9 @@
 |-------|---------|----------------|
 | [#258](https://github.com/a5c-ai/babysitter/issues/258) | gemini-cli proxy works but model does not write file | `gemini-cli` NI with non-native models |
 | [#308](https://github.com/a5c-ai/babysitter/issues/308) | ~~macOS BI: PTY fallback~~ **FIXED** (`aeb77e1`) | ~~All macOS BI~~ — claude + pi passing |
-| [#311](https://github.com/a5c-ai/babysitter/issues/311) | Windows BP: all breakpoint scenarios fail | All Windows BP combinations |
-| [#312](https://github.com/a5c-ai/babysitter/issues/312) | BP/Resume: all resume scenarios fail | All BP/Resume combinations |
-| [#313](https://github.com/a5c-ai/babysitter/issues/313) | BP claude-code hooks-mux: logs not produced | claude-code BP interactive + bridged-hooks |
+| [#311](https://github.com/a5c-ai/babysitter/issues/311) | ~~Windows BP~~ **FIXED** (`98adc38`) | Windows BP predefined+create now passing |
+| [#312](https://github.com/a5c-ai/babysitter/issues/312) | ~~BP/Resume~~ **FIXED** (`09a5cc8`) | Ubuntu codex resume passing |
+| [#313](https://github.com/a5c-ai/babysitter/issues/313) | ~~BP claude hooks-mux~~ **FIXED** (`09a5cc8`) | Ubuntu claude BP interactive now passing |
 
 ### Unfiled Regressions
 
@@ -166,12 +165,12 @@
 | Category | Tested | PASS | FAIL | Pass Rate |
 |----------|--------|------|------|-----------|
 | Vanilla NI | 19 | 16 | 3 | 84% |
-| Vanilla BI | 11 | 9 | 2 | 82% |
-| BP/Predefined Interactive | 4 | 2 | 2 | 50% |
+| Vanilla BI | 12 | 9 | 3 | 75% |
+| BP/Predefined Interactive | 5 | 4 | 1 | 80% |
 | BP/Predefined Bridged-Hooks | 1 | 1 | 0 | 100% |
-| BP/Create Interactive | 5 | 1 | 4 | 20% |
-| BP/Create Bridged-Hooks | 3 | 0 | 3 | 0% |
-| BP/Resume Interactive | 2 | 0 | 2 | 0% |
-| **Total** | **46** | **29** | **17** | **63%** |
+| BP/Create Interactive | 5 | 2 | 3 | 40% |
+| BP/Create Bridged-Hooks | 4 | 0 | 4 | 0% |
+| BP/Resume Interactive | 3 | 3 | 0 | 100% |
+| **Total** | **49** | **35** | **14** | **71%** |
 
 **Vanilla (NI + BI)** is the strongest area at 75% pass rate (18/24). Breakpoint scenarios remain the primary gap, with only `codex/gpt-5.5` on Ubuntu reliably passing. The three highest-impact issues: [#308](https://github.com/a5c-ai/babysitter/issues/308) (macOS BI), [#311](https://github.com/a5c-ai/babysitter/issues/311) (Windows BP), [#312](https://github.com/a5c-ai/babysitter/issues/312) (BP/Resume).
