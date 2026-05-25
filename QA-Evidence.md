@@ -120,6 +120,7 @@
 | OS | Agent | gpt-5.5 |
 |----|-------|---------|
 | Ubuntu | codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26402006117) |
+| Windows | codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26401813481) |
 
 > **BP/Resume fixed!** Hooks-mux check made optional in interactive mode. [#312](https://github.com/a5c-ai/babysitter/issues/312) resolved.
 
@@ -170,7 +171,7 @@
 | BP/Predefined Bridged-Hooks | 1 | 1 | 0 | 100% |
 | BP/Create Interactive | 5 | 2 | 3 | 40% |
 | BP/Create Bridged-Hooks | 4 | 0 | 4 | 0% |
-| BP/Resume Interactive | 3 | 3 | 0 | 100% |
-| **Total** | **49** | **35** | **14** | **71%** |
+| BP/Resume Interactive | 4 | 4 | 0 | 100% |
+| **Total** | **50** | **36** | **14** | **72%** |
 
 **Vanilla (NI + BI)** is the strongest area at 75% pass rate (18/24). Breakpoint scenarios remain the primary gap, with only `codex/gpt-5.5` on Ubuntu reliably passing. The three highest-impact issues: [#308](https://github.com/a5c-ai/babysitter/issues/308) (macOS BI), [#311](https://github.com/a5c-ai/babysitter/issues/311) (Windows BP), [#312](https://github.com/a5c-ai/babysitter/issues/312) (BP/Resume).
