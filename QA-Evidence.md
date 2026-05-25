@@ -23,9 +23,9 @@ Legend: PASS = link to job, — = not yet tested
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| claude-code | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26337125773/job/77532832218) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26337384242/job/77533495677) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26335680767/job/77529337894) |
-| codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26335656970/job/77529059960) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26335674813/job/77529200017) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26335680767/job/77529337895) |
-| pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26401045383) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26336951945/job/77532369250) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26343436428/job/77549722278) |
+| claude-code | FAIL (proxy response not interpreted correctly) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26337384242/job/77533495677) | FAIL (proxy response not interpreted correctly) |
+| codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26335656970/job/77529059960) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26335674813/job/77529200017) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26415098441) |
+| pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26401045383) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26336951945/job/77532369250) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26415098441) |
 | gemini-cli | — | — | — |
 | hermes | — | — | — |
 | cursor-cli | — | — | — |
@@ -63,7 +63,7 @@ Legend: PASS = link to job, — = not yet tested
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
 | claude-code | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26338908808/job/77537549333) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26394725006) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26339136026/job/77538329355) |
-| codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26338908808/job/77537549340) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26339135449/job/77538154564) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26339136026/job/77538329360) |
+| codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26338908808/job/77537549340) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26407086606) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26339136026/job/77538329360) |
 | pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26340643601/job/77542169938) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26394725006) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26341048754/job/77543474661) |
 | gemini-cli | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26343533977/job/77549807755) | — | — |
 | hermes | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26342787956/job/77547845498) | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26368949097/job/77617763292) | — |
@@ -80,7 +80,7 @@ Legend: PASS = link to job, — = not yet tested
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
 | claude-code | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26334429924/job/77525908934) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26401019774) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26335358535/job/77528523795) |
-| codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26334429924/job/77525908940) | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26402016016) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26335358535/job/77528523798) |
+| codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26334429924/job/77525908940) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26415249109) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26335358535/job/77528523798) |
 | pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26336788465/job/77532025378) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26401019774) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26342623823/job/77547644646) |
 | gemini-cli | — | — | — |
 | hermes | — | — | — |
@@ -92,9 +92,9 @@ Legend: PASS = link to job, — = not yet tested
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| claude-code | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26336788465/job/77532025385) | — | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26342914021/job/77548431015) |
-| codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26335669641/job/77529093150) | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26335996420/job/77529904875) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26335997049/job/77530111160) |
-| pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26342914737/job/77548144085) | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26342913411/job/77548185468) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26353587167/job/77576588155) |
+| claude-code | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26336788465/job/77532025385) | FAIL (proxy response issue) | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26342914021/job/77548431015) |
+| codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26415083477) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26415249109) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26335997049/job/77530111160) |
+| pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26415083477) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26415091097) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26353587167/job/77576588155) |
 | gemini-cli | — | — | — |
 | hermes | — | — | — |
 | cursor-cli | — | — | — |
@@ -576,3 +576,5 @@ Legend: PASS = link to job, — = not yet tested
 | `aeb77e1` | Launch: bridge-interactive child_process fallback for macOS ARM64 (output parsing + prompt injection) |
 | `98adc38` | Test harness: cross-platform BP fixture setup (bash→node), shell:true for npm/babysitter on Windows |
 | `09a5cc8` | Test harness: hooks-mux check optional in interactive mode (only required for bridged-hooks) |
+| `5cf62d0` | Launch: BI fallback injects prompt into args via harness delivery method (fixes codex "stdin is not a terminal") |
+| `5cf62d0` | SDK: shell:true on Windows for execFile (fixes claude plugin marketplace install) |
