@@ -71,6 +71,13 @@
 | codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26415249109) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26415249109) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26416135438) |
 | pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26401019774) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26415091097) | — |
 
+### Windows
+
+| Agent | gpt-5.5 | gpt-5.4-mini |
+|-------|---------|--------------|
+| codex | — | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26416142162) |
+| pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26416142162) | — |
+
 > **macOS BI fixed!** PTY fallback child_process path now properly handles output and prompt injection. [#308](https://github.com/a5c-ai/babysitter/issues/308) resolved.
 
 ---
