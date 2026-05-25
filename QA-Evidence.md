@@ -26,12 +26,12 @@
 
 ### Ubuntu
 
-| Agent | gpt-5.5 | gpt-5.4-mini | gemini-3.5-flash | DeepSeek-V4-Pro |
-|-------|---------|--------------|-------------------|-----------------|
-| claude-code | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26386658219) | — | — | — |
-| codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26333451776) | — | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26386658219) | — |
-| pi | — | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26401045383) | — | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26386658219) |
-| gemini-cli | FAIL — [#258](https://github.com/a5c-ai/babysitter/issues/258) | — | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26370393655) | FAIL — [#258](https://github.com/a5c-ai/babysitter/issues/258) |
+| Agent | gpt-5.5 | gpt-5.4-mini | claude-sonnet-4-6 | gemini-3.5-flash | DeepSeek-V4-Pro |
+|-------|---------|--------------|-------------------|-------------------|-----------------|
+| claude-code | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26386658219) | — | — | — | — |
+| codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26333451776) | — | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26401045383) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26386658219) | — |
+| pi | — | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26401045383) | — | — | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26386658219) |
+| gemini-cli | FAIL — [#258](https://github.com/a5c-ai/babysitter/issues/258) | — | — | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26370393655) | FAIL — [#258](https://github.com/a5c-ai/babysitter/issues/258) |
 
 > **Note:** `gemini-cli` passes with its native `gemini-3.5-flash` model but fails with proxied models (`gpt-5.5`, `DeepSeek`). Proxy works correctly (model generates content) but the model doesn't write the file to disk. See [#258](https://github.com/a5c-ai/babysitter/issues/258).
 
@@ -165,13 +165,13 @@
 
 | Category | Tested | PASS | FAIL | Pass Rate |
 |----------|--------|------|------|-----------|
-| Vanilla NI | 16 | 13 | 3 | 81% |
+| Vanilla NI | 17 | 14 | 3 | 82% |
 | Vanilla BI | 11 | 9 | 2 | 82% |
 | BP/Predefined Interactive | 4 | 2 | 2 | 50% |
 | BP/Predefined Bridged-Hooks | 1 | 1 | 0 | 100% |
 | BP/Create Interactive | 5 | 1 | 4 | 20% |
 | BP/Create Bridged-Hooks | 3 | 0 | 3 | 0% |
 | BP/Resume Interactive | 2 | 0 | 2 | 0% |
-| **Total** | **43** | **26** | **17** | **60%** |
+| **Total** | **44** | **27** | **17** | **61%** |
 
 **Vanilla (NI + BI)** is the strongest area at 75% pass rate (18/24). Breakpoint scenarios remain the primary gap, with only `codex/gpt-5.5` on Ubuntu reliably passing. The three highest-impact issues: [#308](https://github.com/a5c-ai/babysitter/issues/308) (macOS BI), [#311](https://github.com/a5c-ai/babysitter/issues/311) (Windows BP), [#312](https://github.com/a5c-ai/babysitter/issues/312) (BP/Resume).
