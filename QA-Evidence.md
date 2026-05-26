@@ -542,6 +542,32 @@ Legend: PASS = link to job, — = not yet tested
 
 ---
 
+## Omni Agent (Internal Harness)
+
+> Omni uses its internal agent-core → agent-runtime → agent-platform stack to call models directly. Launched via `amux launch omni <provider>`.
+
+### gpt-5.4-mini (Azure Foundry)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| omni | — | — | — |
+
+### gemini-3.5-flash (Google)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| omni | — | — | — |
+
+### gpt-5.5 (Azure Foundry)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| omni | — | — | — |
+
+> Tests dispatched. First omni live-stack run in progress.
+
+---
+
 ## Issues Status
 
 | Issue | Summary | Status |
