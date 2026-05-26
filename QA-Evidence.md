@@ -579,7 +579,8 @@ Legend: PASS = link to job, — = not yet tested
 | [#313](https://github.com/a5c-ai/babysitter/issues/313) | BP claude hooks-mux | **FIXED** |
 | [#339](https://github.com/a5c-ai/babysitter/issues/339) | claude-code/mini BI intermittent | Open |
 | [#340](https://github.com/a5c-ai/babysitter/issues/340) | BP bridged-hooks logs missing | **FIXED** (`a1f2d66`) |
-| [#341](https://github.com/a5c-ai/babysitter/issues/341) | gemini-cli NI file write | Open |
+| [#341](https://github.com/a5c-ai/babysitter/issues/341) | gemini-cli NI --yolo missing | **FIXED** (`9ecb285`) |
+| [#368](https://github.com/a5c-ai/babysitter/issues/368) | BP/Create mode fails for claude+pi | Open |
 
 ## Key Fixes Applied (staging branch, 2026-05-23)
 
@@ -600,3 +601,5 @@ Legend: PASS = link to job, — = not yet tested
 | `5cf62d0` | Launch: BI fallback prompt-in-args + SDK shell:true on Windows |
 | `cebff73` | Bridge-hooks: invoke hooks-mux instead of babysitter directly |
 | `a1f2d66` | CI: hooks-mux link pointed to dist/index.js (no-op) — fixed to dist/cli/main.js |
+| `9ecb285` | Atlas: gemini-cli --yolo launch config for auto-approval (root cause of #341) |
+| `25ef6dd` | Atlas+catalog: omni agent as amux-launchable harness with live-stack support |
