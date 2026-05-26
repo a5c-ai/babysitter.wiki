@@ -1,6 +1,6 @@
 # QA Evidence — Live Stack Test Matrix
 
-Last updated: 2026-05-25
+Last updated: 2026-05-26
 
 Legend: PASS = link to job, — = not yet tested
 
@@ -552,7 +552,7 @@ Legend: PASS = link to job, — = not yet tested
 | [#312](https://github.com/a5c-ai/babysitter/issues/312) | BP/Resume hooks check | **FIXED** |
 | [#313](https://github.com/a5c-ai/babysitter/issues/313) | BP claude hooks-mux | **FIXED** |
 | [#339](https://github.com/a5c-ai/babysitter/issues/339) | claude-code/mini BI intermittent | Open |
-| [#340](https://github.com/a5c-ai/babysitter/issues/340) | BP bridged-hooks logs missing | Open |
+| [#340](https://github.com/a5c-ai/babysitter/issues/340) | BP bridged-hooks logs missing | **FIXED** (`a1f2d66`) |
 | [#341](https://github.com/a5c-ai/babysitter/issues/341) | gemini-cli NI file write | Open |
 
 ## Key Fixes Applied (staging branch, 2026-05-23)
@@ -573,3 +573,4 @@ Legend: PASS = link to job, — = not yet tested
 | `09a5cc8` | Test harness: hooks-mux optional in interactive mode |
 | `5cf62d0` | Launch: BI fallback prompt-in-args + SDK shell:true on Windows |
 | `cebff73` | Bridge-hooks: invoke hooks-mux instead of babysitter directly |
+| `a1f2d66` | CI: hooks-mux link pointed to dist/index.js (no-op) — fixed to dist/cli/main.js |
