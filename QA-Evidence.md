@@ -545,26 +545,21 @@ Legend: PASS = link to job, — = not yet tested
 ## Omni Agent (Internal Harness)
 
 > Omni uses its internal agent-core → agent-runtime → agent-platform stack to call models directly. Launched via `amux launch omni <provider>`.
+> **Status:** Proxy chain works (agent-core → transport-mux → Azure foundry), but omni's `yolo` command creates a babysitter process from the prompt instead of executing a simple file-write task. The live-stack test prompt needs adaptation for omni's process-oriented workflow.
 
 ### gpt-5.4-mini (Azure Foundry)
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| omni | — | — | — |
-
-### gemini-3.5-flash (Google)
-
-| Agent | Ubuntu | macOS | Windows |
-|---|---|---|---|
-| omni | — | — | — |
+| omni | FAIL (ProcessDefinitionReportMissing) | FAIL | FAIL |
 
 ### gpt-5.5 (Azure Foundry)
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| omni | — | — | — |
+| omni | FAIL (ProcessDefinitionReportMissing) | — | — |
 
-> Tests dispatched. First omni live-stack run in progress.
+> Proxy chain verified: `agent-core openai → http://proxy/v1 model=gpt-5.4-mini → transport-mux → Azure foundry`. Auth (Bearer token) and model routing work. The failure is in omni's process creation step, not infrastructure.
 
 ---
 
