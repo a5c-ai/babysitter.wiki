@@ -576,6 +576,7 @@ Legend: PASS = link to job, — = not yet tested
 | [#340](https://github.com/a5c-ai/babysitter/issues/340) | BP bridged-hooks logs missing | **FIXED** (`a1f2d66`) |
 | [#341](https://github.com/a5c-ai/babysitter/issues/341) | gemini-cli NI --yolo missing | **FIXED** (`9ecb285`) |
 | [#368](https://github.com/a5c-ai/babysitter/issues/368) | BP/Create mode fails for claude+pi | Open |
+| [#436](https://github.com/a5c-ai/babysitter/issues/436) | Cross-provider proxy fails pi+gemini with sonnet | Open |
 
 ## Key Fixes Applied (staging branch, 2026-05-23)
 
@@ -597,4 +598,5 @@ Legend: PASS = link to job, — = not yet tested
 | `cebff73` | Bridge-hooks: invoke hooks-mux instead of babysitter directly |
 | `a1f2d66` | CI: hooks-mux link pointed to dist/index.js (no-op) — fixed to dist/cli/main.js |
 | `9ecb285` | Atlas: gemini-cli --yolo launch config for auto-approval (root cause of #341) |
+| `ca98429` | Atlas: hermes --yolo launch config (was --auto-approve, wrong flag) |
 | `25ef6dd` | Atlas+catalog: omni agent as amux-launchable harness with live-stack support |
