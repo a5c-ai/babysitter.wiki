@@ -399,7 +399,7 @@ Legend: PASS = link to job, — = not yet tested
 |---|---|---|---|
 | claude-code | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26566129598) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26566131418) | — |
 | codex | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26566129598) | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26566131418) | — |
-| pi | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26568888685) | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26568891169) | — |
+| pi | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26568888685) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26568891169) | — |
 | gemini-cli | — | — | — |
 | hermes | — | — | — |
 | cursor-cli | — | — | — |
