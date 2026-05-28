@@ -581,7 +581,7 @@ Legend: PASS = link to job, — = not yet tested
 | [#482](https://github.com/a5c-ai/babysitter/issues/482) | gemini streaming tool schemas | Merged PR #510 |
 | [#483](https://github.com/a5c-ai/babysitter/issues/483) | gemini-cli NI proxy auth | **BLOCKED** — gemini-cli 0.44.0 auth, needs version pin or real API key |
 | [#484](https://github.com/a5c-ai/babysitter/issues/484) | BP/Create process generation | Merged PR #506 |
-| [#485](https://github.com/a5c-ai/babysitter/issues/485) | Sonnet proxy tool calls | **REOPENED** — PR #501/#529 merged but still fails |
+| [#485](https://github.com/a5c-ai/babysitter/issues/485) | Sonnet — Anthropic credit exhaustion | **BLOCKED** — needs Anthropic billing top-up |
 | [#486](https://github.com/a5c-ai/babysitter/issues/486) | gemini-cli BI PTY fallback | Open |
 | [#487](https://github.com/a5c-ai/babysitter/issues/487) | mini BP model routing | **FIXED** PR #493 |
 | [#488](https://github.com/a5c-ai/babysitter/issues/488) | proxy response loop (Responses tool calls) | Merged PR #492/#525 |
