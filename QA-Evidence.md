@@ -577,16 +577,16 @@ Legend: PASS = link to job, — = not yet tested
 | [#341](https://github.com/a5c-ai/babysitter/issues/341) | gemini-cli NI --yolo missing | **FIXED** (`9ecb285`) |
 | [#368](https://github.com/a5c-ai/babysitter/issues/368) | BP/Create mode fails for claude+pi | **FIXED** (PR #428) |
 | [#436](https://github.com/a5c-ai/babysitter/issues/436) | Cross-provider proxy fails pi+gemini with sonnet | Closed |
-| [#468](https://github.com/a5c-ai/babysitter/issues/468) | hermes 0 tool calls (proxy tool schema translation) | Open |
-| [#482](https://github.com/a5c-ai/babysitter/issues/482) | gemini-cli/mini proxy response format | Open |
-| [#483](https://github.com/a5c-ai/babysitter/issues/483) | gemini-cli NI regression — "Invalid auth method selected" | Open |
-| [#484](https://github.com/a5c-ai/babysitter/issues/484) | BP/Create mode fails for claude-code and pi | Open |
-| [#485](https://github.com/a5c-ai/babysitter/issues/485) | Sonnet fails all BP and BI modes through proxy | Open |
-| [#486](https://github.com/a5c-ai/babysitter/issues/486) | gemini-cli BI fails on Ubuntu/Windows (PTY fallback) | Open |
-| [#487](https://github.com/a5c-ai/babysitter/issues/487) | gpt-5.4-mini too weak for most BP modes | Open |
-| [#488](https://github.com/a5c-ai/babysitter/issues/488) | gemini-3.5-flash fails all BP modes through proxy | Open |
-| [#489](https://github.com/a5c-ai/babysitter/issues/489) | DeepSeek-V4-Pro BP intermittent (timeouts/flaky) | Open |
-| [#490](https://github.com/a5c-ai/babysitter/issues/490) | codex bridged-hooks flaky on macOS/Windows | Open |
+| [#468](https://github.com/a5c-ai/babysitter/issues/468) | hermes proxy config routing | PR [#507](https://github.com/a5c-ai/babysitter/pull/507) |
+| [#482](https://github.com/a5c-ai/babysitter/issues/482) | gemini streaming tool schemas | PR [#510](https://github.com/a5c-ai/babysitter/pull/510) |
+| [#483](https://github.com/a5c-ai/babysitter/issues/483) | gemini-cli NI auth regression | PR [#508](https://github.com/a5c-ai/babysitter/pull/508) (**verified PASS**) |
+| [#484](https://github.com/a5c-ai/babysitter/issues/484) | BP/Create process generation | PR [#506](https://github.com/a5c-ai/babysitter/pull/506) |
+| [#485](https://github.com/a5c-ai/babysitter/issues/485) | Sonnet proxy tool calls | PR [#501](https://github.com/a5c-ai/babysitter/pull/501) |
+| [#486](https://github.com/a5c-ai/babysitter/issues/486) | gemini-cli BI PTY fallback | Open |
+| [#487](https://github.com/a5c-ai/babysitter/issues/487) | mini BP model routing | **MERGED** PR [#493](https://github.com/a5c-ai/babysitter/pull/493) |
+| [#488](https://github.com/a5c-ai/babysitter/issues/488) | proxy response loop (Responses tool calls) | PR [#492](https://github.com/a5c-ai/babysitter/pull/492) |
+| [#489](https://github.com/a5c-ai/babysitter/issues/489) | DeepSeek BP timeout | PR [#511](https://github.com/a5c-ai/babysitter/pull/511) |
+| [#490](https://github.com/a5c-ai/babysitter/issues/490) | hooks-mux shim resolution macOS/Windows | PR [#494](https://github.com/a5c-ai/babysitter/pull/494) |
 | [#491](https://github.com/a5c-ai/babysitter/issues/491) | Vanilla BI claude-code Windows mini/DeepSeek | Open |
 
 ## Key Fixes Applied (staging branch, 2026-05-23)
