@@ -577,11 +577,11 @@ Legend: PASS = link to job, — = not yet tested
 | [#341](https://github.com/a5c-ai/babysitter/issues/341) | gemini-cli NI --yolo missing | **FIXED** (`9ecb285`) |
 | [#368](https://github.com/a5c-ai/babysitter/issues/368) | BP/Create mode fails for claude+pi | **FIXED** (PR #428) |
 | [#436](https://github.com/a5c-ai/babysitter/issues/436) | Cross-provider proxy fails pi+gemini with sonnet | Closed |
-| [#468](https://github.com/a5c-ai/babysitter/issues/468) | hermes proxy config routing | **REOPENED** — PR #507 merged but still fails |
+| [#468](https://github.com/a5c-ai/babysitter/issues/468) | hermes 0 stdout in -z mode | **FIX PUSHED** `318d061` — adds --output-format jsonl to hermes args |
 | [#482](https://github.com/a5c-ai/babysitter/issues/482) | gemini streaming tool schemas | Merged PR #510 |
-| [#483](https://github.com/a5c-ai/babysitter/issues/483) | gemini-cli NI proxy auth (foundry models) | **REOPENED** — PR #508 only fixed native Google, proxy path still fails |
+| [#483](https://github.com/a5c-ai/babysitter/issues/483) | gemini-cli NI proxy auth (foundry models) | **FIX PUSHED** `0181e06` — uses real GOOGLE_API_KEY from env |
 | [#484](https://github.com/a5c-ai/babysitter/issues/484) | BP/Create process generation | Merged PR #506 |
-| [#485](https://github.com/a5c-ai/babysitter/issues/485) | Sonnet proxy tool calls | **REOPENED** — PR #501 merged but still fails |
+| [#485](https://github.com/a5c-ai/babysitter/issues/485) | Sonnet proxy tool calls | **REOPENED** — PR #501/#529 merged but still fails |
 | [#486](https://github.com/a5c-ai/babysitter/issues/486) | gemini-cli BI PTY fallback | Open |
 | [#487](https://github.com/a5c-ai/babysitter/issues/487) | mini BP model routing | **FIXED** PR #493 |
 | [#488](https://github.com/a5c-ai/babysitter/issues/488) | proxy response loop (Responses tool calls) | Merged PR #492/#525 |
