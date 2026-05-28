@@ -572,12 +572,13 @@ Legend: PASS = link to job, — = not yet tested
 | [#311](https://github.com/a5c-ai/babysitter/issues/311) | Windows BP fixture setup | **FIXED** |
 | [#312](https://github.com/a5c-ai/babysitter/issues/312) | BP/Resume hooks check | **FIXED** |
 | [#313](https://github.com/a5c-ai/babysitter/issues/313) | BP claude hooks-mux | **FIXED** |
-| [#339](https://github.com/a5c-ai/babysitter/issues/339) | claude-code/mini BI intermittent | Open |
+| [#339](https://github.com/a5c-ai/babysitter/issues/339) | claude-code BI intermittent | **FIXED** (PR #427) |
 | [#340](https://github.com/a5c-ai/babysitter/issues/340) | BP bridged-hooks logs missing | **FIXED** (`a1f2d66`) |
 | [#341](https://github.com/a5c-ai/babysitter/issues/341) | gemini-cli NI --yolo missing | **FIXED** (`9ecb285`) |
-| [#368](https://github.com/a5c-ai/babysitter/issues/368) | BP/Create mode fails for claude+pi | Open |
+| [#368](https://github.com/a5c-ai/babysitter/issues/368) | BP/Create mode fails for claude+pi | **FIXED** (PR #428) |
 | [#436](https://github.com/a5c-ai/babysitter/issues/436) | Cross-provider proxy fails pi+gemini with sonnet | Open |
-| [#468](https://github.com/a5c-ai/babysitter/issues/468) | hermes 0 output with -z headless prompt | Open |
+| [#468](https://github.com/a5c-ai/babysitter/issues/468) | hermes 0 output with -z headless prompt | **FIXED** (stdin+yolo) |
+| [#482](https://github.com/a5c-ai/babysitter/issues/482) | gemini-cli/mini proxy response format | Open |
 
 ## Key Fixes Applied (staging branch, 2026-05-23)
 
