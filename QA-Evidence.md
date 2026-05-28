@@ -16,8 +16,8 @@ Legend: PASS = link to job, — = not yet tested
 | gemini-cli | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26470394945) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26494309394) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26494318144) |
 | hermes | blocked [#468](https://github.com/a5c-ai/babysitter/issues/468) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26342787956/job/77547845508) | blocked [#468](https://github.com/a5c-ai/babysitter/issues/468) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26343534656/job/77549765571) | blocked [#468](https://github.com/a5c-ai/babysitter/issues/468) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26343535268/job/77550029456) |
 | cursor-cli | — | — | — |
-| copilot-cli | — | — | — |
-| opencode | — | — | — |
+| copilot-cli | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
+| opencode | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
 
 ### gpt-5.4-mini (Azure Foundry)
 
@@ -83,8 +83,8 @@ Legend: PASS = link to job, — = not yet tested
 | gemini-cli | blocked [#486](https://github.com/a5c-ai/babysitter/issues/486) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26556074722) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26494309394) | blocked [#486](https://github.com/a5c-ai/babysitter/issues/486) |
 | hermes | blocked [#468](https://github.com/a5c-ai/babysitter/issues/468) | blocked [#468](https://github.com/a5c-ai/babysitter/issues/468) | blocked [#468](https://github.com/a5c-ai/babysitter/issues/468) |
 | cursor-cli | — | — | — |
-| copilot-cli | — | — | — |
-| opencode | — | — | — |
+| copilot-cli | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587720892) | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587722907) | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587724972) |
+| opencode | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587720892) | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587722907) | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587724972) |
 
 ### gpt-5.4-mini (Azure Foundry)
 
@@ -577,9 +577,9 @@ Legend: PASS = link to job, — = not yet tested
 | [#341](https://github.com/a5c-ai/babysitter/issues/341) | gemini-cli NI --yolo missing | **FIXED** (`9ecb285`) |
 | [#368](https://github.com/a5c-ai/babysitter/issues/368) | BP/Create mode fails for claude+pi | **FIXED** (PR #428) |
 | [#436](https://github.com/a5c-ai/babysitter/issues/436) | Cross-provider proxy fails pi+gemini with sonnet | Closed |
-| [#468](https://github.com/a5c-ai/babysitter/issues/468) | hermes 0 stdout in -z mode | **FIX PUSHED** `318d061` — adds --output-format jsonl to hermes args |
+| [#468](https://github.com/a5c-ai/babysitter/issues/468) | hermes 0 stdout in -z mode | Open — --output-format jsonl didn't fix it |
 | [#482](https://github.com/a5c-ai/babysitter/issues/482) | gemini streaming tool schemas | Merged PR #510 |
-| [#483](https://github.com/a5c-ai/babysitter/issues/483) | gemini-cli NI proxy auth (foundry models) | **FIX PUSHED** `0181e06` — uses real GOOGLE_API_KEY from env |
+| [#483](https://github.com/a5c-ai/babysitter/issues/483) | gemini-cli NI proxy auth | **BLOCKED** — gemini-cli 0.44.0 auth, needs version pin or real API key |
 | [#484](https://github.com/a5c-ai/babysitter/issues/484) | BP/Create process generation | Merged PR #506 |
 | [#485](https://github.com/a5c-ai/babysitter/issues/485) | Sonnet proxy tool calls | **REOPENED** — PR #501/#529 merged but still fails |
 | [#486](https://github.com/a5c-ai/babysitter/issues/486) | gemini-cli BI PTY fallback | Open |
