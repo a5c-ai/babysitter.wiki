@@ -196,7 +196,7 @@ Legend: PASS = link to job, — = not yet tested
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| claude-code | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26556899373) | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26556903485) | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26557897354) |
+| claude-code | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26556899373) | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26556903485) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26560617070) |
 | codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26368525486/job/77616629960) | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26556903485) | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26369727160/job/77620109348) |
 | pi | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26556899373) | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26556903485) | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26556895288) |
 | gemini-cli | — | — | — |
@@ -465,8 +465,8 @@ Legend: PASS = link to job, — = not yet tested
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
 | claude-code | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26556899373) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26556903485) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26557897354) |
-| codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26532114139) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26559065984) | — |
-| pi | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26559064938) | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26559065984) | — |
+| codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26532114139) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26559065984) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26560617070) |
+| pi | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26559064938) | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26559065984) | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26560617070) |
 | gemini-cli | — | — | — |
 | hermes | — | — | — |
 | cursor-cli | — | — | — |
