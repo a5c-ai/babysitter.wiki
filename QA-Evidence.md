@@ -576,9 +576,14 @@ Legend: PASS = link to job, — = not yet tested
 | [#340](https://github.com/a5c-ai/babysitter/issues/340) | BP bridged-hooks logs missing | **FIXED** (`a1f2d66`) |
 | [#341](https://github.com/a5c-ai/babysitter/issues/341) | gemini-cli NI --yolo missing | **FIXED** (`9ecb285`) |
 | [#368](https://github.com/a5c-ai/babysitter/issues/368) | BP/Create mode fails for claude+pi | **FIXED** (PR #428) |
-| [#436](https://github.com/a5c-ai/babysitter/issues/436) | Cross-provider proxy fails pi+gemini with sonnet | Open |
+| [#436](https://github.com/a5c-ai/babysitter/issues/436) | Cross-provider proxy fails pi+gemini with sonnet | Closed |
 | [#468](https://github.com/a5c-ai/babysitter/issues/468) | hermes 0 tool calls (proxy tool schema translation) | Open |
 | [#482](https://github.com/a5c-ai/babysitter/issues/482) | gemini-cli/mini proxy response format | Open |
+| [#483](https://github.com/a5c-ai/babysitter/issues/483) | gemini-cli NI regression — "Invalid auth method selected" | Open |
+| [#484](https://github.com/a5c-ai/babysitter/issues/484) | BP/Create mode fails for claude-code and pi | Open |
+| [#485](https://github.com/a5c-ai/babysitter/issues/485) | Sonnet fails all BP and BI modes through proxy | Open |
+| [#486](https://github.com/a5c-ai/babysitter/issues/486) | gemini-cli BI fails on Ubuntu/Windows (PTY fallback) | Open |
+| [#487](https://github.com/a5c-ai/babysitter/issues/487) | gpt-5.4-mini too weak for most BP modes | Open |
 
 ## Key Fixes Applied (staging branch, 2026-05-23)
 
