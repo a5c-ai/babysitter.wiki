@@ -184,7 +184,7 @@ Legend: PASS = link to job, — = not yet tested
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
 | claude-code | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26556074722) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26556078703) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26556082323) |
-| codex | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26556074722) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26556078703) | — |
+| codex | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26556074722) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26556078703) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) |
 | pi | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26556074722) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26556078703) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26556082323) |
 | gemini-cli | blocked [#483](https://github.com/a5c-ai/babysitter/issues/483) | blocked [#483](https://github.com/a5c-ai/babysitter/issues/483) | blocked [#483](https://github.com/a5c-ai/babysitter/issues/483) |
 | hermes | blocked [#468](https://github.com/a5c-ai/babysitter/issues/468) | blocked [#468](https://github.com/a5c-ai/babysitter/issues/468) | blocked [#468](https://github.com/a5c-ai/babysitter/issues/468) |
@@ -251,8 +251,8 @@ Legend: PASS = link to job, — = not yet tested
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
 | claude-code | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26563877980) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26563884241) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26563890174) |
-| codex | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26563877980) | — | — |
-| pi | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26563877980) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26563884241) | — |
+| codex | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26563877980) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) |
+| pi | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26563877980) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26563884241) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) |
 | gemini-cli | blocked [#483](https://github.com/a5c-ai/babysitter/issues/483) | blocked [#483](https://github.com/a5c-ai/babysitter/issues/483) | blocked [#483](https://github.com/a5c-ai/babysitter/issues/483) |
 | hermes | blocked [#468](https://github.com/a5c-ai/babysitter/issues/468) | blocked [#468](https://github.com/a5c-ai/babysitter/issues/468) | blocked [#468](https://github.com/a5c-ai/babysitter/issues/468) |
 | cursor-cli | — | — | — |
@@ -317,9 +317,9 @@ Legend: PASS = link to job, — = not yet tested
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| claude-code | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26343260018/job/77549067433) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26343260486/job/77549062276) | — |
-| codex | — | — | — |
-| pi | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26343260018/job/77549067431) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26343260486/job/77549062264) | — |
+| claude-code | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26343260018/job/77549067433) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26343260486/job/77549062276) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) |
+| codex | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) |
+| pi | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26343260018/job/77549067431) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26343260486/job/77549062264) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) |
 | gemini-cli | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26343260018/job/77549067436) | blocked [#483](https://github.com/a5c-ai/babysitter/issues/483) | blocked [#483](https://github.com/a5c-ai/babysitter/issues/483) |
 | hermes | blocked [#468](https://github.com/a5c-ai/babysitter/issues/468) | blocked [#468](https://github.com/a5c-ai/babysitter/issues/468) | blocked [#468](https://github.com/a5c-ai/babysitter/issues/468) |
 | cursor-cli | — | — | — |
@@ -384,9 +384,9 @@ Legend: PASS = link to job, — = not yet tested
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| claude-code | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26343260018/job/77549067433) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26343260486/job/77549062276) | — |
-| codex | — | — | — |
-| pi | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26343260018/job/77549067431) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26343260486/job/77549062264) | — |
+| claude-code | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26343260018/job/77549067433) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26343260486/job/77549062276) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) |
+| codex | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) |
+| pi | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26343260018/job/77549067431) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26343260486/job/77549062264) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) |
 | gemini-cli | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26343260018/job/77549067436) | blocked [#483](https://github.com/a5c-ai/babysitter/issues/483) | blocked [#483](https://github.com/a5c-ai/babysitter/issues/483) |
 | hermes | blocked [#468](https://github.com/a5c-ai/babysitter/issues/468) | blocked [#468](https://github.com/a5c-ai/babysitter/issues/468) | blocked [#468](https://github.com/a5c-ai/babysitter/issues/468) |
 | cursor-cli | — | — | — |
@@ -453,7 +453,7 @@ Legend: PASS = link to job, — = not yet tested
 |---|---|---|---|
 | claude-code | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26563877980) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26563884241) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26563890174) |
 | codex | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26563877980) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26563884241) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26563890174) |
-| pi | — | — | — |
+| pi | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) |
 | gemini-cli | blocked [#483](https://github.com/a5c-ai/babysitter/issues/483) | blocked [#483](https://github.com/a5c-ai/babysitter/issues/483) | blocked [#483](https://github.com/a5c-ai/babysitter/issues/483) |
 | hermes | blocked [#468](https://github.com/a5c-ai/babysitter/issues/468) | blocked [#468](https://github.com/a5c-ai/babysitter/issues/468) | blocked [#468](https://github.com/a5c-ai/babysitter/issues/468) |
 | cursor-cli | — | — | — |
@@ -518,9 +518,9 @@ Legend: PASS = link to job, — = not yet tested
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| claude-code | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26563877980) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26563884241) | — |
-| codex | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26563877980) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26563884241) | — |
-| pi | — | — | — |
+| claude-code | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26563877980) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26563884241) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) |
+| codex | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26563877980) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26563884241) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) |
+| pi | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) | blocked [#488](https://github.com/a5c-ai/babysitter/issues/488) |
 | gemini-cli | blocked [#483](https://github.com/a5c-ai/babysitter/issues/483) | blocked [#483](https://github.com/a5c-ai/babysitter/issues/483) | blocked [#483](https://github.com/a5c-ai/babysitter/issues/483) |
 | hermes | blocked [#468](https://github.com/a5c-ai/babysitter/issues/468) | blocked [#468](https://github.com/a5c-ai/babysitter/issues/468) | blocked [#468](https://github.com/a5c-ai/babysitter/issues/468) |
 | cursor-cli | — | — | — |
