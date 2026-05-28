@@ -577,7 +577,7 @@ Legend: PASS = link to job, — = not yet tested
 | [#341](https://github.com/a5c-ai/babysitter/issues/341) | gemini-cli NI --yolo missing | **FIXED** (`9ecb285`) |
 | [#368](https://github.com/a5c-ai/babysitter/issues/368) | BP/Create mode fails for claude+pi | **FIXED** (PR #428) |
 | [#436](https://github.com/a5c-ai/babysitter/issues/436) | Cross-provider proxy fails pi+gemini with sonnet | Open |
-| [#468](https://github.com/a5c-ai/babysitter/issues/468) | hermes 0 output with -z headless prompt | **FIXED** (stdin+yolo) |
+| [#468](https://github.com/a5c-ai/babysitter/issues/468) | hermes 0 tool calls (proxy tool schema translation) | Open |
 | [#482](https://github.com/a5c-ai/babysitter/issues/482) | gemini-cli/mini proxy response format | Open |
 
 ## Key Fixes Applied (staging branch, 2026-05-23)
