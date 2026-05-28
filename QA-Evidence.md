@@ -577,7 +577,7 @@ Legend: PASS = link to job, — = not yet tested
 | [#341](https://github.com/a5c-ai/babysitter/issues/341) | gemini-cli NI --yolo missing | **FIXED** (`9ecb285`) |
 | [#368](https://github.com/a5c-ai/babysitter/issues/368) | BP/Create mode fails for claude+pi | **FIXED** (PR #428) |
 | [#436](https://github.com/a5c-ai/babysitter/issues/436) | Cross-provider proxy fails pi+gemini with sonnet | Closed |
-| [#468](https://github.com/a5c-ai/babysitter/issues/468) | hermes 0 stdout in -z mode | Open — --output-format jsonl didn't fix it |
+| [#468](https://github.com/a5c-ai/babysitter/issues/468) | hermes stdin delivery | **PARTIAL FIX** `8e29dd9` — gemini-flash PASS, foundry models need OPENAI_BASE_URL |
 | [#482](https://github.com/a5c-ai/babysitter/issues/482) | gemini streaming tool schemas | Merged PR #510 |
 | [#483](https://github.com/a5c-ai/babysitter/issues/483) | gemini-cli NI proxy auth | **BLOCKED** — gemini-cli 0.44.0 auth, needs version pin or real API key |
 | [#484](https://github.com/a5c-ai/babysitter/issues/484) | BP/Create process generation | Merged PR #506 |
@@ -587,7 +587,7 @@ Legend: PASS = link to job, — = not yet tested
 | [#488](https://github.com/a5c-ai/babysitter/issues/488) | proxy response loop (Responses tool calls) | Merged PR #492/#525 |
 | [#489](https://github.com/a5c-ai/babysitter/issues/489) | DeepSeek BP timeout | Merged PR #511 |
 | [#490](https://github.com/a5c-ai/babysitter/issues/490) | hooks-mux shim resolution macOS/Windows | **FIXED** PR #494 (**verified all 3 OS**) |
-| [#491](https://github.com/a5c-ai/babysitter/issues/491) | Vanilla BI claude-code Windows mini/DeepSeek | Open |
+| [#491](https://github.com/a5c-ai/babysitter/issues/491) | BI Windows mini/DeepSeek too slow for 600s timeout | **WONTFIX** — performance characteristic, not a bug |
 
 ## Key Fixes Applied (staging branch, 2026-05-23)
 
