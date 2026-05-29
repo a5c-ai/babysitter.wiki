@@ -577,9 +577,9 @@ Legend: PASS = link to job, — = not yet tested
 | [#341](https://github.com/a5c-ai/babysitter/issues/341) | gemini-cli NI --yolo missing | **FIXED** (`9ecb285`) |
 | [#368](https://github.com/a5c-ai/babysitter/issues/368) | BP/Create mode fails for claude+pi | **FIXED** (PR #428) |
 | [#436](https://github.com/a5c-ai/babysitter/issues/436) | Cross-provider proxy fails pi+gemini with sonnet | Closed |
-| [#468](https://github.com/a5c-ai/babysitter/issues/468) | hermes stdin delivery | **PARTIAL FIX** `8e29dd9` — gemini-flash PASS, foundry models need OPENAI_BASE_URL |
+| [#468](https://github.com/a5c-ai/babysitter/issues/468) | hermes stdin + proxy routing | **PARTIAL** — gemini-flash PASS, foundry needs hermes provider config fix |
 | [#482](https://github.com/a5c-ai/babysitter/issues/482) | gemini streaming tool schemas | Merged PR #510 |
-| [#483](https://github.com/a5c-ai/babysitter/issues/483) | gemini-cli NI proxy auth | **FIX PUSHED** `fbea902` — pinned to 0.43.0, PASS on Ubuntu+macOS |
+| [#483](https://github.com/a5c-ai/babysitter/issues/483) | gemini-cli NI proxy auth | **FIXED** `fbea902` — pinned to 0.43.0, verified all 3 OS |
 | [#484](https://github.com/a5c-ai/babysitter/issues/484) | BP/Create process generation | Merged PR #506 |
 | [#485](https://github.com/a5c-ai/babysitter/issues/485) | Sonnet — Anthropic credit exhaustion | **BLOCKED** — needs Anthropic billing top-up |
 | [#486](https://github.com/a5c-ai/babysitter/issues/486) | gemini-cli BI PTY fallback | Open |
