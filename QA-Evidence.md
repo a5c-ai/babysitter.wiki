@@ -212,7 +212,7 @@ Legend: PASS = link to job, — = not yet tested
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
 | claude-code | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26557888546) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26557892783) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26557897354) |
-| codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26439673808) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26585128915) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26585131497) |
+| codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26658254651) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26658274675) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26585131497) |
 | pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26553082216) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26555490337) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26555491265) |
 | gemini-cli | blocked [#563](https://github.com/a5c-ai/babysitter/issues/563) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26624474807) | blocked [#563](https://github.com/a5c-ai/babysitter/issues/563) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26624474807) | blocked [#563](https://github.com/a5c-ai/babysitter/issues/563) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26624474807) |
 | hermes | blocked [#468](https://github.com/a5c-ai/babysitter/issues/468) | blocked [#468](https://github.com/a5c-ai/babysitter/issues/468) | blocked [#468](https://github.com/a5c-ai/babysitter/issues/468) |
