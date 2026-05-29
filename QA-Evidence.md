@@ -579,7 +579,7 @@ Legend: PASS = link to job, — = not yet tested
 | [#436](https://github.com/a5c-ai/babysitter/issues/436) | Cross-provider proxy fails pi+gemini with sonnet | Closed |
 | [#468](https://github.com/a5c-ai/babysitter/issues/468) | hermes stdin delivery | **PARTIAL FIX** `8e29dd9` — gemini-flash PASS, foundry models need OPENAI_BASE_URL |
 | [#482](https://github.com/a5c-ai/babysitter/issues/482) | gemini streaming tool schemas | Merged PR #510 |
-| [#483](https://github.com/a5c-ai/babysitter/issues/483) | gemini-cli NI proxy auth | **BLOCKED** — gemini-cli 0.44.0 auth, needs version pin or real API key |
+| [#483](https://github.com/a5c-ai/babysitter/issues/483) | gemini-cli NI proxy auth | **FIX PUSHED** `fbea902` — pinned to 0.43.0, PASS on Ubuntu+macOS |
 | [#484](https://github.com/a5c-ai/babysitter/issues/484) | BP/Create process generation | Merged PR #506 |
 | [#485](https://github.com/a5c-ai/babysitter/issues/485) | Sonnet — Anthropic credit exhaustion | **BLOCKED** — needs Anthropic billing top-up |
 | [#486](https://github.com/a5c-ai/babysitter/issues/486) | gemini-cli BI PTY fallback | Open |
