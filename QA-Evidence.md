@@ -26,7 +26,7 @@ Legend: PASS = link to job, — = not yet tested
 | claude-code | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26415884158) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26337384242/job/77533495677) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26415255360) |
 | codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26415083477) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26335674813/job/77529200017) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26415098441) |
 | pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26525391595) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26525404751) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26415098441) |
-| gemini-cli | FAIL (mini too weak) | FAIL | FAIL |
+| gemini-cli | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26620881590) | FAIL | FAIL |
 | hermes | FAIL | blocked [#468](https://github.com/a5c-ai/babysitter/issues/468) | blocked [#468](https://github.com/a5c-ai/babysitter/issues/468) |
 | cursor-cli | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
