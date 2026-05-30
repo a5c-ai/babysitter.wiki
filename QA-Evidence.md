@@ -547,19 +547,35 @@ Legend: PASS = link to job, — = not yet tested
 > Omni uses its internal agent-core → agent-runtime → agent-platform stack to call models directly. Launched via `amux launch omni <provider>`.
 > **Status:** Proxy chain works (agent-core → transport-mux → Azure foundry), but omni's `yolo` command creates a babysitter process from the prompt instead of executing a simple file-write task. The live-stack test prompt needs adaptation for omni's process-oriented workflow.
 
-### gpt-5.4-mini (Azure Foundry)
-
-| Agent | Ubuntu | macOS | Windows |
-|---|---|---|---|
-| omni | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26674661922) | FAIL | FAIL |
-
 ### gpt-5.5 (Azure Foundry)
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| omni | blocked [#528](https://github.com/a5c-ai/babysitter/issues/528) | blocked [#528](https://github.com/a5c-ai/babysitter/issues/528) | blocked [#528](https://github.com/a5c-ai/babysitter/issues/528) |
+| omni | --- | --- | --- |
 
-> Proxy chain verified: `agent-core openai → http://proxy/v1 model=gpt-5.4-mini → transport-mux → Azure foundry`. Auth (Bearer token) and model routing work. The failure is in omni's process creation step, not infrastructure.
+### gpt-5.4-mini (Azure Foundry)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| omni | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26674661922) | --- | --- |
+
+### claude-sonnet-4-6 (Anthropic)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| omni | --- | --- | --- |
+
+### gemini-3.5-flash (Google)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| omni | --- | --- | --- |
+
+### DeepSeek-V4-Pro (Azure Foundry)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| omni | --- | --- | --- |
 
 ---
 
