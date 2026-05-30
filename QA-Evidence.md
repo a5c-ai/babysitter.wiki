@@ -551,7 +551,7 @@ Legend: PASS = link to job, — = not yet tested
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| omni | --- | --- | --- |
+| omni | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26677281824) | --- | --- |
 
 ### gpt-5.4-mini (Azure Foundry)
 
@@ -563,19 +563,19 @@ Legend: PASS = link to job, — = not yet tested
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| omni | --- | --- | --- |
+| omni | blocked [#485](https://github.com/a5c-ai/babysitter/issues/485) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26677294606) | --- | --- |
 
 ### gemini-3.5-flash (Google)
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| omni | --- | --- | --- |
+| omni | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26677294606) | --- | --- |
 
 ### DeepSeek-V4-Pro (Azure Foundry)
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| omni | --- | --- | --- |
+| omni | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26677294606) | --- | --- |
 
 ---
 
