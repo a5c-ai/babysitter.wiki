@@ -551,7 +551,7 @@ Legend: PASS = link to job, — = not yet tested
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| omni | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26677281824) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26677285758) | --- |
+| omni | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26677281824) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26677285758) | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26677286584) |
 
 ### gpt-5.4-mini (Azure Foundry)
 
