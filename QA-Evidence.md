@@ -551,13 +551,13 @@ Legend: PASS = link to job, — = not yet tested
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| omni | FAIL (ProcessDefinitionReportMissing) | FAIL | FAIL |
+| omni | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26674661922) | FAIL | FAIL |
 
 ### gpt-5.5 (Azure Foundry)
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| omni | FAIL (ProcessDefinitionReportMissing) | blocked [#528](https://github.com/a5c-ai/babysitter/issues/528) | blocked [#528](https://github.com/a5c-ai/babysitter/issues/528) |
+| omni | blocked [#528](https://github.com/a5c-ai/babysitter/issues/528) | blocked [#528](https://github.com/a5c-ai/babysitter/issues/528) | blocked [#528](https://github.com/a5c-ai/babysitter/issues/528) |
 
 > Proxy chain verified: `agent-core openai → http://proxy/v1 model=gpt-5.4-mini → transport-mux → Azure foundry`. Auth (Bearer token) and model routing work. The failure is in omni's process creation step, not infrastructure.
 
