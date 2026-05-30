@@ -557,7 +557,7 @@ Legend: PASS = link to job, — = not yet tested
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| omni | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26674661922) | --- | --- |
+| omni | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26674661922) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26677499820) | --- |
 
 ### claude-sonnet-4-6 (Anthropic)
 
@@ -575,7 +575,7 @@ Legend: PASS = link to job, — = not yet tested
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| omni | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26677294606) | --- | --- |
+| omni | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26677294606) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26677499820) | --- |
 
 ---
 
