@@ -634,12 +634,12 @@ Target: all these combinations must PASS on all 3 OS.
 
 | Agent + Model | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| codex + gpt-5.5 | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26722582927) | --- | --- |
-| claude-code + claude-sonnet-4-6 | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26722582927) | --- | --- |
-| gemini-cli + gemini-3.5-flash | FAIL(https://github.com/a5c-ai/babysitter/actions/runs/26722582927) | --- | --- |
-| pi + gpt-5.5 | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26722582927) | --- | --- |
-| hermes + DeepSeek-V4-Pro | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26722582927) | --- | --- |
-| omni + gpt-5.5 | --- | --- | --- |
+| codex + gpt-5.5 | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26724300919) | --- | --- |
+| claude-code + claude-sonnet-4-6 | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26724300919) | --- | --- |
+| gemini-cli + gemini-3.5-flash | FAIL — quick exit, likely GOOGLE_API_KEY | --- | --- |
+| pi + gpt-5.5 | FAIL — 4/7 journal events, bridge-hooks stop loop not continuing | --- | --- |
+| hermes + DeepSeek-V4-Pro | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26724300919) | --- | --- |
+| omni + gpt-5.5 | FAIL — `omni call` exited, verification failed | --- | --- |
 
 ## Primary Full Tests — BP/Resume Interactive
 
