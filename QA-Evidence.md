@@ -69,7 +69,7 @@ Legend: PASS = link to job, — = not yet tested
 | hermes | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26675176896) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26680636017) | blocked [#468](https://github.com/a5c-ai/babysitter/issues/468) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26523764098) |
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
-| opencode | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26704626500) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26704631045) | SKIPPED [#561](https://github.com/a5c-ai/babysitter/issues/561) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
+| opencode | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26704626500) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26704631045) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26704631790) |
 
 ## Vanilla Bridged-Interactive (BI)
 
