@@ -627,3 +627,15 @@ Legend: PASS = link to job, — = not yet tested
 | `9ecb285` | Atlas: gemini-cli --yolo launch config for auto-approval (root cause of #341) |
 | `ca98429` | Atlas: hermes --yolo launch config (was --auto-approve, wrong flag) |
 | `25ef6dd` | Atlas+catalog: omni agent as amux-launchable harness with live-stack support |
+
+## Primary Full Tests — BP/Create Interactive
+
+Target: all these combinations must PASS on all 3 OS.
+
+| Agent + Model | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| codex + gpt-5.5 | --- | --- | --- |
+| claude-code + claude-sonnet-4-6 | --- | --- | --- |
+| gemini-cli + gemini-3.5-flash | --- | --- | --- |
+| pi + gpt-5.5 | --- | --- | --- |
+| hermes + DeepSeek-V4-Pro | --- | --- | --- |
