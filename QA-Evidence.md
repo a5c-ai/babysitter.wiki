@@ -639,7 +639,7 @@ Target: all these combinations must PASS on all 3 OS.
 | gemini-cli + gemini-3.5-flash | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727100617) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727101232) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727101972) |
 | pi + gpt-5.5 | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727572929) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727101232) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727101972) |
 | hermes + DeepSeek-V4-Pro | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26725073731) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26725074307) | FAIL |
-| omni + gpt-5.5 | FAIL — omni call exits non-zero | FAIL | FAIL |
+| omni + gpt-5.5 | FAIL — agent-core model can't drive SDK loop | FAIL | FAIL |
 
 ## Primary Full Tests — BP/Resume Interactive
 
