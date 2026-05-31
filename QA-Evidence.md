@@ -637,7 +637,7 @@ Target: all these combinations must PASS on all 3 OS.
 | codex + gpt-5.5 | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26725073731) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26725074307) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26725075376) |
 | claude-code + claude-sonnet-4-6 | FAIL — Anthropic API error | FAIL | FAIL |
 | gemini-cli + gemini-3.5-flash | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727100617) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727101232) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727101972) |
-| pi + gpt-5.5 | FAIL (SIGTERM idle kill) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727101232) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727101972) |
+| pi + gpt-5.5 | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727572929) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727101232) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727101972) |
 | hermes + DeepSeek-V4-Pro | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26725073731) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26725074307) | FAIL |
 | omni + gpt-5.5 | FAIL — omni call exits non-zero | FAIL | FAIL |
 
