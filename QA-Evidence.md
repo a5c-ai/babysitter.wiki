@@ -634,8 +634,8 @@ Target: all these combinations must PASS on all 3 OS.
 
 | Agent + Model | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| codex + gpt-5.5 | --- | --- | --- |
+| codex + gpt-5.5 | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26722582927) | --- | --- |
 | claude-code + claude-sonnet-4-6 | --- | --- | --- |
 | gemini-cli + gemini-3.5-flash | --- | --- | --- |
-| pi + gpt-5.5 | --- | --- | --- |
+| pi + gpt-5.5 | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26722582927) | --- | --- |
 | hermes + DeepSeek-V4-Pro | --- | --- | --- |
