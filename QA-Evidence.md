@@ -634,12 +634,12 @@ Target: all these combinations must PASS on all 3 OS.
 
 | Agent + Model | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| codex + gpt-5.5 | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26724300919) | --- | --- |
-| claude-code + claude-sonnet-4-6 | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26724300919) | --- | --- |
-| gemini-cli + gemini-3.5-flash | FAIL — quick exit, likely GOOGLE_API_KEY | --- | --- |
-| pi + gpt-5.5 | FAIL — 4/7 journal events, bridge-hooks stop loop not continuing | --- | --- |
-| hermes + DeepSeek-V4-Pro | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26724300919) | --- | --- |
-| omni + gpt-5.5 | FAIL — `omni call` exited, verification failed | --- | --- |
+| codex + gpt-5.5 | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26725073731) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26725074307) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26725075376) |
+| claude-code + claude-sonnet-4-6 | FAIL — Anthropic API error | FAIL | FAIL |
+| gemini-cli + gemini-3.5-flash | pending (--skip-trust fix + verification fix) | pending | pending |
+| pi + gpt-5.5 | pending (verification fix) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26725074307) | pending |
+| hermes + DeepSeek-V4-Pro | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26725073731) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26725074307) | FAIL |
+| omni + gpt-5.5 | FAIL — omni call exits non-zero | FAIL | FAIL |
 
 ## Primary Full Tests — BP/Resume Interactive
 
