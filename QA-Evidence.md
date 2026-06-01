@@ -678,7 +678,7 @@ Target: all these combinations must PASS on all 3 OS.
 | claude-code + gpt-5.5 | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26743021443) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26743579015) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26743580836) |
 | gemini-cli + gemini-3.5-flash | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727100617) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727101232) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727101972) |
 | pi + gpt-5.5 | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727572929) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727101232) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727101972) |
-| hermes + DeepSeek-V4-Pro | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26736796790) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26725074307) | KNOWN LIMITATION — ConPTY >45 min for any BP task |
+| hermes + DeepSeek-V4-Pro | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26736796790) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26725074307) | SKIPPED — ConPTY >60 min (hermes Windows BP needs native stdin) |
 | tula + gpt-5.5 | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26748426067) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26748844088) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26748845924) |
 
 ## Primary Full Tests — BP/Resume Interactive
