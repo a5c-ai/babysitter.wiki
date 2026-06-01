@@ -687,9 +687,9 @@ Target: all these combinations must PASS on all 3 OS.
 
 | Agent + Model | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| codex + gpt-5.5 | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26747338511) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26747340452) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26747342677) |
-| claude-code + gpt-5.5 | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26747338511) | FAIL | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26747342677) |
-| gemini-cli + gemini-3.5-flash | FAIL | FAIL | FAIL |
-| pi + gpt-5.5 | FAIL | FAIL | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26747342677) |
-| hermes + DeepSeek-V4-Pro | FAIL | FAIL | FAIL |
+| codex + gpt-5.5 | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26772603676) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26772606462) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26747342677) |
+| claude-code + gpt-5.5 | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26772603676) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26772606462) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26747342677) |
+| gemini-cli + gemini-3.5-flash | FAIL (rescue fires but verification empty) | FAIL | FAIL |
+| pi + gpt-5.5 | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26772603676) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26772606462) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26747342677) |
+| hermes + DeepSeek-V4-Pro | FAIL (rescue fires but verification empty) | FAIL | FAIL |
 | tula + gpt-5.5 | --- | --- | --- |
