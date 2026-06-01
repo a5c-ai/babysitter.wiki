@@ -638,7 +638,7 @@ Target: all these combinations must PASS on all 3 OS.
 | claude-code + claude-sonnet-4-6 | FAIL — Anthropic API error | FAIL | FAIL |
 | gemini-cli + gemini-3.5-flash | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727100617) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727101232) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727101972) |
 | pi + gpt-5.5 | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727572929) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727101232) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727101972) |
-| hermes + DeepSeek-V4-Pro | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26725073731) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26725074307) | FAIL |
+| hermes + DeepSeek-V4-Pro | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26736796790) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26725074307) | FAIL — CI token generation fails on Windows |
 | omni + gpt-5.5 | FAIL — agent-core+gpt-5.5 can't follow babysitter tool protocol | FAIL | FAIL |
 
 ## Primary Full Tests — BP/Resume Interactive
@@ -647,9 +647,9 @@ Target: all these combinations must PASS on all 3 OS.
 
 | Agent + Model | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| codex + gpt-5.5 | --- | --- | --- |
-| claude-code + claude-sonnet-4-6 | --- | --- | --- |
-| gemini-cli + gemini-3.5-flash | --- | --- | --- |
-| pi + gpt-5.5 | --- | --- | --- |
-| hermes + DeepSeek-V4-Pro | --- | --- | --- |
-| omni + gpt-5.5 | --- | --- | --- |
+| codex + gpt-5.5 | pending | --- | --- |
+| claude-code + claude-sonnet-4-6 | FAIL (credits) | FAIL (credits) | --- |
+| gemini-cli + gemini-3.5-flash | FAIL | FAIL | FAIL |
+| pi + gpt-5.5 | FAIL | FAIL | --- |
+| hermes + DeepSeek-V4-Pro | FAIL | FAIL | --- |
+| omni + gpt-5.5 | FAIL | FAIL | FAIL |
