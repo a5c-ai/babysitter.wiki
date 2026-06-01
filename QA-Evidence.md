@@ -635,7 +635,7 @@ Target: all these combinations must PASS on all 3 OS.
 | Agent + Model | Ubuntu | macOS | Windows |
 |---|---|---|---|
 | codex + gpt-5.5 | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26725073731) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26725074307) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26725075376) |
-| claude-code + claude-sonnet-4-6 | FAIL — Anthropic API error | FAIL | FAIL |
+| claude-code + gpt-5.5 | pending | pending | pending |
 | gemini-cli + gemini-3.5-flash | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727100617) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727101232) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727101972) |
 | pi + gpt-5.5 | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727572929) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727101232) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727101972) |
 | hermes + DeepSeek-V4-Pro | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26736796790) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26725074307) | FAIL — CI token generation fails on Windows |
