@@ -678,8 +678,8 @@ Target: all these combinations must PASS on all 3 OS.
 | claude-code + gpt-5.5 | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26743021443) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26743579015) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26743580836) |
 | gemini-cli + gemini-3.5-flash | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727100617) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727101232) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727101972) |
 | pi + gpt-5.5 | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727572929) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727101232) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727101972) |
-| hermes + DeepSeek-V4-Pro | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26736796790) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26725074307) | FAIL — CI token generation fails on Windows |
-| tula + gpt-5.5 | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26748426067) | pending | pending |
+| hermes + DeepSeek-V4-Pro | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26736796790) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26725074307) | FAIL — ConPTY too slow, times out at 35 min |
+| tula + gpt-5.5 | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26748426067) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26748844088) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26748845924) |
 
 ## Primary Full Tests — BP/Resume Interactive
 
