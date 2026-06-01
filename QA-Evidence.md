@@ -542,40 +542,40 @@ Legend: PASS = link to job, — = not yet tested
 
 ---
 
-## Omni Agent (Internal Harness)
+## Tula Agent (Internal Harness)
 
-> Omni uses its internal agent-core → agent-runtime → agent-platform stack to call models directly. Launched via `amux launch omni <provider>`.
-> **Status:** Proxy chain works (agent-core → transport-mux → Azure foundry), but omni's `yolo` command creates a babysitter process from the prompt instead of executing a simple file-write task. The live-stack test prompt needs adaptation for omni's process-oriented workflow.
+> Tula uses its internal agent-core → agent-runtime → agent-platform stack to call models directly. Launched via `amux launch tula <provider>`.
+> **Status:** Proxy chain works (agent-core → transport-mux → Azure foundry), but tula's `yolo` command creates a babysitter process from the prompt instead of executing a simple file-write task. The live-stack test prompt needs adaptation for tula's process-oriented workflow.
 
 ### gpt-5.5 (Azure Foundry)
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| omni | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26677281824) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26677285758) | SKIPPED [#615](https://github.com/a5c-ai/babysitter/issues/615) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26677286584) |
+| tula | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26677281824) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26677285758) | SKIPPED [#615](https://github.com/a5c-ai/babysitter/issues/615) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26677286584) |
 
 ### gpt-5.4-mini (Azure Foundry)
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| omni | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26674661922) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26677499820) | SKIPPED [#528](https://github.com/a5c-ai/babysitter/issues/528) |
+| tula | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26674661922) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26677499820) | SKIPPED [#528](https://github.com/a5c-ai/babysitter/issues/528) |
 
 ### claude-sonnet-4-6 (Anthropic)
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| omni | SKIPPED [#485](https://github.com/a5c-ai/babysitter/issues/485) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26677294606) | SKIPPED [#528](https://github.com/a5c-ai/babysitter/issues/528) | SKIPPED |
+| tula | SKIPPED [#485](https://github.com/a5c-ai/babysitter/issues/485) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26677294606) | SKIPPED [#528](https://github.com/a5c-ai/babysitter/issues/528) | SKIPPED |
 
 ### gemini-3.5-flash (Google)
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| omni | SKIPPED [#615](https://github.com/a5c-ai/babysitter/issues/615) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26677294606) | SKIPPED [#528](https://github.com/a5c-ai/babysitter/issues/528) | SKIPPED |
+| tula | SKIPPED [#615](https://github.com/a5c-ai/babysitter/issues/615) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26677294606) | SKIPPED [#528](https://github.com/a5c-ai/babysitter/issues/528) | SKIPPED |
 
 ### DeepSeek-V4-Pro (Azure Foundry)
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| omni | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26677294606) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26677499820) | SKIPPED [#528](https://github.com/a5c-ai/babysitter/issues/528) |
+| tula | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26677294606) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26677499820) | SKIPPED [#528](https://github.com/a5c-ai/babysitter/issues/528) |
 
 ---
 
@@ -626,7 +626,7 @@ Legend: PASS = link to job, — = not yet tested
 | `a1f2d66` | CI: hooks-mux link pointed to dist/index.js (no-op) — fixed to dist/cli/main.js |
 | `9ecb285` | Atlas: gemini-cli --yolo launch config for auto-approval (root cause of #341) |
 | `ca98429` | Atlas: hermes --yolo launch config (was --auto-approve, wrong flag) |
-| `25ef6dd` | Atlas+catalog: omni agent as amux-launchable harness with live-stack support |
+| `25ef6dd` | Atlas+catalog: tula agent as amux-launchable harness with live-stack support |
 
 ## Primary Full Tests — BP/Create Interactive
 
@@ -639,7 +639,7 @@ Target: all these combinations must PASS on all 3 OS.
 | gemini-cli + gemini-3.5-flash | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727100617) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727101232) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727101972) |
 | pi + gpt-5.5 | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727572929) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727101232) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26727101972) |
 | hermes + DeepSeek-V4-Pro | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26736796790) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26725074307) | FAIL — CI token generation fails on Windows |
-| omni + gpt-5.5 | FAIL — agent-core+gpt-5.5 can't follow babysitter tool protocol | FAIL | FAIL |
+| tula + gpt-5.5 | FAIL — agent-core+gpt-5.5 can't follow babysitter tool protocol | FAIL | FAIL |
 
 ## Primary Full Tests — BP/Resume Interactive
 
@@ -652,4 +652,4 @@ Target: all these combinations must PASS on all 3 OS.
 | gemini-cli + gemini-3.5-flash | FAIL | FAIL | FAIL |
 | pi + gpt-5.5 | FAIL | FAIL | --- |
 | hermes + DeepSeek-V4-Pro | FAIL | FAIL | --- |
-| omni + gpt-5.5 | FAIL | FAIL | FAIL |
+| tula + gpt-5.5 | FAIL | FAIL | FAIL |

@@ -9,21 +9,21 @@
 - c37f18de0 feat(graph): track Cohere Command A+ and Embed v4 (a5c automation, 21 hours ago)
 - b39c512e1 feat(atlas): track Mistral Large 3 and Medium 3.5 (a5c-ai agent, 21 hours ago)
 - ca359f4a4 feat(krate): add Envoy AI Gateway dependency and KrateModelRoute CRD (Tal Muskal, 21 hours ago)
-- 25ef6dd42 feat(omni): add omni agent as amux-launchable harness with live-stack support (Tal Muskal, 21 hours ago)
+- 25ef6dd42 feat(tula): add tula agent as amux-launchable harness with live-stack support (Tal Muskal, 21 hours ago)
 - b627b64c6 feat(krate-web): add For Agents documentation page with MCP setup guide (Tal Muskal, 22 hours ago)
 - 80cdfa162 feat(krate): add resource contract tests and server-side validation (Tal Muskal, 22 hours ago)
 
 ### fix
 - 0e4576396 fix(hermes): add --auto-approve launch config for NI file writes (Tal Muskal, 6 minutes ago)
-- 2aefa94e4 fix(atlas): set omni plugin-target npmPublishable=false (Tal Muskal, 7 minutes ago)
+- 2aefa94e4 fix(atlas): set tula plugin-target npmPublishable=false (Tal Muskal, 7 minutes ago)
 - 735811478 fix(krate): remove broken Envoy AI Gateway Helm subchart dependency (Tal Muskal, 27 minutes ago)
-- f4b8b240e fix(omni): use non-Azure proxy mode so agent-core sends Bearer auth (Tal Muskal, 20 hours ago)
-- 4ab83c990 fix(omni): inject AMUX_* proxy env vars for agent-core endpoint resolution (Tal Muskal, 20 hours ago)
-- 65b995a05 fix(omni): map 'omni' to 'omni yolo' in CLI_COMMAND_MAP, fix prompt delivery (Tal Muskal, 20 hours ago)
+- f4b8b240e fix(tula): use non-Azure proxy mode so agent-core sends Bearer auth (Tal Muskal, 20 hours ago)
+- 4ab83c990 fix(tula): inject AMUX_* proxy env vars for agent-core endpoint resolution (Tal Muskal, 20 hours ago)
+- 65b995a05 fix(tula): map 'tula' to 'tula yolo' in CLI_COMMAND_MAP, fix prompt delivery (Tal Muskal, 20 hours ago)
 - 50815d58d fix(launch): TS errors — optional chaining on adapter, rename duplicate launchBehavior (Tal Muskal, 20 hours ago)
-- ef50e66ba fix(launch): allow catalog-only harnesses (no adapter) like omni to be launched (Tal Muskal, 21 hours ago)
+- ef50e66ba fix(launch): allow catalog-only harnesses (no adapter) like tula to be launched (Tal Muskal, 21 hours ago)
 - 9ecb2859e fix(gemini-cli): add --yolo launch config for auto-approval in NI mode (Tal Muskal, 21 hours ago)
-- 3451e5728 fix(live-stack): skip amux install for omni (already linked by CI workflow) (Tal Muskal, 21 hours ago)
+- 3451e5728 fix(live-stack): skip amux install for tula (already linked by CI workflow) (Tal Muskal, 21 hours ago)
 - 541935650 fix(agent-platform): fix PI_PARENT_PROMPT_TIMEOUT_MS=0 causing instant abort (Tal Muskal, 21 hours ago)
 - 8a704053a fix(krate): fix 4 resource schema mismatches caught by strengthened contract tests (Tal Muskal, 21 hours ago)
 
@@ -39,7 +39,7 @@
 
 ### ci
 - 02b2d5017 fix(ci): fix bridge-hooks tests for spawnSync, fix extension-mux sdkDefaults count (Tal Muskal, 23 minutes ago)
-- 88aae424e fix(ci): update tests for timeout=900000, exclude omni from hooks adapters, fix extension-mux counts (Tal Muskal, 10 hours ago)
+- 88aae424e fix(ci): update tests for timeout=900000, exclude tula from hooks adapters, fix extension-mux counts (Tal Muskal, 10 hours ago)
 
 ### chore
 - 1435ff462 Audit Llama 4 405B graph record (a5c agent, 21 hours ago)
