@@ -692,4 +692,4 @@ Target: all these combinations must PASS on all 3 OS.
 | gemini-cli + gemini-3.5-flash | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26838898036) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26843131637) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26843133201) |
 | pi + gpt-5.5 | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26772603676) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26772606462) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26747342677) |
 | hermes + DeepSeek-V4-Pro | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26838898036) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26843131637) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26843133201) |
-| tula + gpt-5.5 | --- | --- | --- |
+| tula + gpt-5.5 | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26846423511) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26846424980) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26846426767) |
