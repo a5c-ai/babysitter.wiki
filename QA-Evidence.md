@@ -66,6 +66,20 @@ Legend: PASS = link to job, — = not yet tested
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
 | opencode | SKIPPED [#561](https://github.com/a5c-ai/babysitter/issues/561) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#561](https://github.com/a5c-ai/babysitter/issues/561) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#561](https://github.com/a5c-ai/babysitter/issues/561) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
 
+
+### gemini-3.1-pro-preview (Google)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| claude-code | --- | --- | --- |
+| codex | --- | --- | --- |
+| pi | --- | --- | --- |
+| gemini-cli | --- | --- | --- |
+| hermes | --- | --- | --- |
+| cursor-cli | --- | --- | --- |
+| copilot-cli | --- | --- | --- |
+| opencode | --- | --- | --- |
+
 ### DeepSeek-V4-Pro (Azure Foundry)
 
 | Agent | Ubuntu | macOS | Windows |
@@ -142,6 +156,20 @@ Legend: PASS = link to job, — = not yet tested
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
 | opencode | SKIPPED [#561](https://github.com/a5c-ai/babysitter/issues/561) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#561](https://github.com/a5c-ai/babysitter/issues/561) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#561](https://github.com/a5c-ai/babysitter/issues/561) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
+
+
+### gemini-3.1-pro-preview (Google)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| claude-code | --- | --- | --- |
+| codex | --- | --- | --- |
+| pi | --- | --- | --- |
+| gemini-cli | --- | --- | --- |
+| hermes | --- | --- | --- |
+| cursor-cli | --- | --- | --- |
+| copilot-cli | --- | --- | --- |
+| opencode | --- | --- | --- |
 
 ### DeepSeek-V4-Pro (Azure Foundry)
 
@@ -220,6 +248,20 @@ Legend: PASS = link to job, — = not yet tested
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
 | opencode | SKIPPED [#561](https://github.com/a5c-ai/babysitter/issues/561) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#561](https://github.com/a5c-ai/babysitter/issues/561) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#561](https://github.com/a5c-ai/babysitter/issues/561) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
 
+
+### gemini-3.1-pro-preview (Google)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| claude-code | --- | --- | --- |
+| codex | --- | --- | --- |
+| pi | --- | --- | --- |
+| gemini-cli | --- | --- | --- |
+| hermes | --- | --- | --- |
+| cursor-cli | --- | --- | --- |
+| copilot-cli | --- | --- | --- |
+| opencode | --- | --- | --- |
+
 ### DeepSeek-V4-Pro (Azure Foundry)
 
 | Agent | Ubuntu | macOS | Windows |
@@ -296,6 +338,20 @@ Legend: PASS = link to job, — = not yet tested
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
 | opencode | SKIPPED [#561](https://github.com/a5c-ai/babysitter/issues/561) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#561](https://github.com/a5c-ai/babysitter/issues/561) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#561](https://github.com/a5c-ai/babysitter/issues/561) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
+
+
+### gemini-3.1-pro-preview (Google)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| claude-code | --- | --- | --- |
+| codex | --- | --- | --- |
+| pi | --- | --- | --- |
+| gemini-cli | --- | --- | --- |
+| hermes | --- | --- | --- |
+| cursor-cli | --- | --- | --- |
+| copilot-cli | --- | --- | --- |
+| opencode | --- | --- | --- |
 
 ### DeepSeek-V4-Pro (Azure Foundry)
 
@@ -374,6 +430,20 @@ Legend: PASS = link to job, — = not yet tested
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
 | opencode | SKIPPED [#561](https://github.com/a5c-ai/babysitter/issues/561) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#561](https://github.com/a5c-ai/babysitter/issues/561) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#561](https://github.com/a5c-ai/babysitter/issues/561) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
 
+
+### gemini-3.1-pro-preview (Google)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| claude-code | --- | --- | --- |
+| codex | --- | --- | --- |
+| pi | --- | --- | --- |
+| gemini-cli | --- | --- | --- |
+| hermes | --- | --- | --- |
+| cursor-cli | --- | --- | --- |
+| copilot-cli | --- | --- | --- |
+| opencode | --- | --- | --- |
+
 ### DeepSeek-V4-Pro (Azure Foundry)
 
 | Agent | Ubuntu | macOS | Windows |
@@ -450,6 +520,20 @@ Legend: PASS = link to job, — = not yet tested
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
 | opencode | SKIPPED [#561](https://github.com/a5c-ai/babysitter/issues/561) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#561](https://github.com/a5c-ai/babysitter/issues/561) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#561](https://github.com/a5c-ai/babysitter/issues/561) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
+
+
+### gemini-3.1-pro-preview (Google)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| claude-code | --- | --- | --- |
+| codex | --- | --- | --- |
+| pi | --- | --- | --- |
+| gemini-cli | --- | --- | --- |
+| hermes | --- | --- | --- |
+| cursor-cli | --- | --- | --- |
+| copilot-cli | --- | --- | --- |
+| opencode | --- | --- | --- |
 
 ### DeepSeek-V4-Pro (Azure Foundry)
 
@@ -528,6 +612,20 @@ Legend: PASS = link to job, — = not yet tested
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
 | opencode | SKIPPED [#561](https://github.com/a5c-ai/babysitter/issues/561) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#561](https://github.com/a5c-ai/babysitter/issues/561) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#561](https://github.com/a5c-ai/babysitter/issues/561) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
 
+
+### gemini-3.1-pro-preview (Google)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| claude-code | --- | --- | --- |
+| codex | --- | --- | --- |
+| pi | --- | --- | --- |
+| gemini-cli | --- | --- | --- |
+| hermes | --- | --- | --- |
+| cursor-cli | --- | --- | --- |
+| copilot-cli | --- | --- | --- |
+| opencode | --- | --- | --- |
+
 ### DeepSeek-V4-Pro (Azure Foundry)
 
 | Agent | Ubuntu | macOS | Windows |
@@ -605,6 +703,20 @@ Legend: PASS = link to job, — = not yet tested
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
 | opencode | SKIPPED [#561](https://github.com/a5c-ai/babysitter/issues/561) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#561](https://github.com/a5c-ai/babysitter/issues/561) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#561](https://github.com/a5c-ai/babysitter/issues/561) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
 
+
+### gemini-3.1-pro-preview (Google)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| claude-code | --- | --- | --- |
+| codex | --- | --- | --- |
+| pi | --- | --- | --- |
+| gemini-cli | --- | --- | --- |
+| hermes | --- | --- | --- |
+| cursor-cli | --- | --- | --- |
+| copilot-cli | --- | --- | --- |
+| opencode | --- | --- | --- |
+
 ### DeepSeek-V4-Pro (Azure Foundry)
 
 | Agent | Ubuntu | macOS | Windows |
@@ -650,6 +762,13 @@ Legend: PASS = link to job, — = not yet tested
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
 | genty | SKIPPED [#615](https://github.com/a5c-ai/babysitter/issues/615) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26677294606) | SKIPPED [#528](https://github.com/a5c-ai/babysitter/issues/528) | SKIPPED |
+
+
+### gemini-3.1-pro-preview (Google)
+
+| Agent | Ubuntu | macOS | Windows |
+|---|---|---|---|
+| genty | --- | --- | --- |
 
 ### DeepSeek-V4-Pro (Azure Foundry)
 
