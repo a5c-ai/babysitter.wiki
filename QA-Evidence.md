@@ -71,11 +71,13 @@ Legend: PASS = link to job, — = not yet tested
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| claude-code | --- | --- | --- |
-| codex | --- | --- | --- |
-| pi | --- | --- | --- |
-| gemini-cli | --- | --- | --- |
-| hermes | --- | --- | --- |
+| claude-code | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27002776208/job/79688717273) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27002777582/job/79688991745) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27002778755/job/79689754192) |
+| codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27002776208/job/79688717280) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27002777582/job/79688991750) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27002778755/job/79689754202) |
+| pi | --- | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27002777582/job/79688991729) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27002778755/job/79689754288) |
+| gemini-cli | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27002776208/job/79688717275) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27002777582/job/79688991751) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27002778755/job/79689754218) |
+| hermes | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27002776208/job/79688717291) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27002777582/job/79688991755) | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
+| genty | --- | --- | --- |
+| antigravity | --- | --- | --- |
 | cursor-cli | --- | --- | --- |
 | copilot-cli | --- | --- | --- |
 | opencode | --- | --- | --- |
