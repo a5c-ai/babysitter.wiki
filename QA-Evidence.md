@@ -1,6 +1,6 @@
 # QA Evidence — Live Stack Test Matrix
 
-Last updated: 2026-06-04
+Last updated: 2026-06-06
 
 Legend: PASS = link to job, — = not yet tested
 
@@ -164,11 +164,13 @@ Legend: PASS = link to job, — = not yet tested
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| claude-code | --- | --- | --- |
-| codex | --- | --- | --- |
-| pi | --- | --- | --- |
+| claude-code | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27058420166/job/79867956159) | --- | --- |
+| codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27058420166/job/79867956148) | --- | --- |
+| pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27058420166/job/79867956146) | --- | --- |
 | gemini-cli | --- | --- | --- |
 | hermes | --- | --- | --- |
+| genty | --- | --- | --- |
+| antigravity | --- | --- | --- |
 | cursor-cli | --- | --- | --- |
 | copilot-cli | --- | --- | --- |
 | opencode | --- | --- | --- |
