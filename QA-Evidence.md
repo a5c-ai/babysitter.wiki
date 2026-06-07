@@ -423,8 +423,8 @@ Legend: PASS = link to job, — = not yet tested
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| claude-code | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26587657232) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26590009942) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26590009942) |
-| codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26636262031) | SKIPPED [#563](https://github.com/a5c-ai/babysitter/issues/563) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26625154550) | SKIPPED [#563](https://github.com/a5c-ai/babysitter/issues/563) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26625154550) |
+| claude-code | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27060338217/job/79873073269) | --- | --- |
+| codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27060338217/job/79873073279) | --- | --- |
 | pi | SKIPPED [#563](https://github.com/a5c-ai/babysitter/issues/563) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26625154550) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26343260018/job/77549067431) | SKIPPED [#563](https://github.com/a5c-ai/babysitter/issues/563) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26625154550) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26343260486/job/77549062264) | SKIPPED [#563](https://github.com/a5c-ai/babysitter/issues/563) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26625154550) |
 | gemini-cli | SKIPPED [#563](https://github.com/a5c-ai/babysitter/issues/563) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26343260018/job/77549067436) | SKIPPED [#563](https://github.com/a5c-ai/babysitter/issues/563) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26624474807) | SKIPPED [#563](https://github.com/a5c-ai/babysitter/issues/563) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26624474807) |
 | hermes | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
