@@ -829,7 +829,7 @@ Legend: PASS = link to job, — = not yet tested
 | `a1f2d66` | CI: hooks-mux link pointed to dist/index.js (no-op) — fixed to dist/cli/main.js |
 | `9ecb285` | Atlas: gemini-cli --yolo launch config for auto-approval (root cause of #341) |
 | `ca98429` | Atlas: hermes --yolo launch config (was --auto-approve, wrong flag) |
-| `25ef6dd` | Atlas+catalog: tula agent as amux-launchable harness with live-stack support |
+| `25ef6dd` | Atlas+catalog: genty agent as adapters-launchable harness with live-stack support |
 
 ## Primary Full Tests — BP/Create Interactive
 
