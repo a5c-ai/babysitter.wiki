@@ -164,9 +164,9 @@ Legend: PASS = link to job, — = not yet tested
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| claude-code | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27058420166/job/79867956159) | --- | --- |
-| codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27058420166/job/79867956148) | --- | --- |
-| pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27058420166/job/79867956146) | --- | --- |
+| claude-code | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27058420166/job/79867956159) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27101588258/job/79984454322) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27101589312/job/79985179226) |
+| codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27058420166/job/79867956148) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27101588258/job/79984454319) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27101589312/job/79985179227) |
+| pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27058420166/job/79867956146) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27101588258/job/79984454321) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27101589312/job/79985179219) |
 | gemini-cli | --- | --- | --- |
 | hermes | --- | --- | --- |
 | genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
@@ -257,8 +257,8 @@ Legend: PASS = link to job, — = not yet tested
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| claude-code | --- | --- | --- |
-| codex | --- | --- | --- |
+| claude-code | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27101590774/job/79984548505) | --- | --- |
+| codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27101590774/job/79984548516) | --- | --- |
 | codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27002802642/job/79689001833) | --- | --- |
 | gemini-cli | --- | --- | --- |
 | hermes | --- | --- | --- |
