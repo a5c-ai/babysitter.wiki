@@ -395,7 +395,7 @@ Legend: PASS = link to job, — = not yet tested
 |---|---|---|---|
 | claude-code | --- | --- | --- |
 | codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26688273258) | --- | --- |
-| pi | --- | --- | --- |
+| pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27118342779/job/80030420882) | --- | --- |
 | gemini-cli | --- | --- | --- |
 | hermes | --- | --- | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
 | genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
@@ -575,7 +575,7 @@ Legend: PASS = link to job, — = not yet tested
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| claude-code | --- | --- | --- |
+| claude-code | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27118343694/job/80030458454) | --- | --- |
 | codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26563877980) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26563884241) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26563890174) |
 | pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26567684681) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26567686519) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26567688192) |
 | gemini-cli | --- | --- | --- |
@@ -590,9 +590,9 @@ Legend: PASS = link to job, — = not yet tested
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| claude-code | --- | --- | --- |
-| codex | --- | --- | --- |
-| pi | --- | --- | --- |
+| claude-code | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27118344694/job/80030466032) | --- | --- |
+| codex | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27118344694/job/80030466037) | --- | --- |
+| pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27118344694/job/80030466036) | --- | --- |
 | gemini-cli | --- | --- | --- |
 | hermes | --- | --- | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
 | genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
