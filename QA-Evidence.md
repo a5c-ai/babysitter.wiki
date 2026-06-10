@@ -2,7 +2,7 @@
 
 Last updated: 2026-06-10
 
-> Verified 2026-06-10 via [run 27259214362](https://github.com/a5c-ai/babysitter/actions/runs/27259214362): 10 PASS / 11 FAIL (1 job — hermes/gpt-5.5 bp/create interactive — still running at verification time, left unchanged). One regression: Vanilla NI · DeepSeek-V4-Pro · pi · Ubuntu flipped PASS→FAIL (E2E step failed, infra steps green). All other failures were known-skipped genty (#936) / antigravity (#945); credit cells await Anthropic billing (#485).
+> Verified 2026-06-10 via [run 27259214362](https://github.com/a5c-ai/babysitter/actions/runs/27259214362) (complete): 12 PASS / 11 FAIL. One regression: Vanilla NI · DeepSeek-V4-Pro · pi · Ubuntu flipped PASS→FAIL (E2E step failed, infra steps green). All other failures were known-skipped genty (#936) / antigravity (#945). The late-finishing PASS cells (hermes/gpt-5.5 + pi/DeepSeek-V4-Pro, bp/create interactive) are untracked combos (matrix tracks hermes+DeepSeek for BP/Create; hermes #468 SKIPs are vanilla-foundry) — no cell change. Credit cells await Anthropic billing (#485).
 
 Legend: PASS = link to job, — = not yet tested
 
