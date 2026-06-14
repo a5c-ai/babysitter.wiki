@@ -4,6 +4,8 @@ Last updated: 2026-06-11
 
 > **#936 RESOLVED (2026-06-11).** genty live-stack is fixed at the root across 5 layers: (1) real tool-calling wired into genty-core (`58cc4cc27`), (2) the "Effect failed" JSON-parse spin on the in-process orchestration path (`aa5637b12`+`a39848b6b`), (3) agent non-convergence + the decisive toolless-delegated-worker bug, found via a local Azure repro (`33a59a10e`), (4)/(5) the run now anchors on `<workspace>/.a5c/runs` so completion-proof is discoverable — the genty CLI was eagerly defaulting the runs dir to global, defeating the workspace anchor (`270de90c3`+`fe1aa68f8`). **genty · vanilla NI · gpt-5.5 GREEN on all 3 OSes** ([Ubuntu](https://github.com/a5c-ai/babysitter/actions/runs/27366900253) / [macOS](https://github.com/a5c-ai/babysitter/actions/runs/27372411571) / [Windows](https://github.com/a5c-ai/babysitter/actions/runs/27372413000); all 7 checks pass). Dispatched the other 5 NI models (gpt-5.4-mini, sonnet, gemini-3.5-flash, gemini-3.1-pro, DeepSeek) across all 3 OSes — they all FAIL on the **`file-creation`** check ONLY (orchestration is fine: run-completion + completion-proof + tool-calling all pass; the model emits the content as ~12k-char text but never writes the target file). That is a model-adherence gap, NOT #936 → tracked in [#956](https://github.com/a5c-ai/babysitter/issues/956). genty BI/BP/interactive cells not yet dispatched.
 >
+> **Relabel (2026-06-13):** all 114 stale `SKIPPED [#936]` genty cells were re-marked `— (#936 fixed; redispatch)` — #936 is **closed**, so they are no longer blocked by an open bug, just not-yet-redispatched. Expectation on redispatch: **gpt-5.5 cells pass**; **weak-model NI cells are capped by [#956](https://github.com/a5c-ai/babysitter/issues/956)** (file-creation/journal-events ceiling); genty BI/BP-mode cells use a different path (`genty call --process`) and are unverified. Cells are flipped to PASS only on a real passing run, never inferred.
+>
 > Verified 2026-06-10 via [run 27259214362](https://github.com/a5c-ai/babysitter/actions/runs/27259214362) (complete): 12 PASS / 11 FAIL. One regression: Vanilla NI · DeepSeek-V4-Pro · pi · Ubuntu flipped PASS→FAIL — reproducible (failed 2×, ~3 min; SIGTERM/timeout with tool calls returning "(no output)"; NI-mode-specific, BI passes) → tracked in [#954](https://github.com/a5c-ai/babysitter/issues/954). All other failures were known-skipped genty (#936) / antigravity (#945). The late-finishing PASS cells (hermes/gpt-5.5 + pi/DeepSeek-V4-Pro, bp/create interactive) are untracked combos (matrix tracks hermes+DeepSeek for BP/Create; hermes #468 SKIPs are vanilla-foundry) — no cell change. Credit cells await Anthropic billing (#485).
 
 Legend: PASS = link to job, — = not yet tested
@@ -112,7 +114,7 @@ Legend: PASS = link to job, — = not yet tested
 | pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26336788465/job/77532025378) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26401019774) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26525345591) |
 | gemini-cli | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26627547476) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26494309394) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26627553011) |
 | hermes | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26686510065) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26686531005) | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 | antigravity | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) |
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587720892) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587722907) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587724972) |
@@ -127,7 +129,7 @@ Legend: PASS = link to job, — = not yet tested
 | pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26415083477) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26415091097) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26525345591) |
 | gemini-cli | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26632451080) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26705152615) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26632452229) |
 | hermes | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26686510065) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26687306207) | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 | antigravity | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) |
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
@@ -142,7 +144,7 @@ Legend: PASS = link to job, — = not yet tested
 | pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26343438317/job/77549532689) | BLOCKED (credits) [#485](https://github.com/a5c-ai/babysitter/issues/485) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26368366370/job/77616497760) |
 | gemini-cli | BLOCKED (credits) [#485](https://github.com/a5c-ai/babysitter/issues/485) | --- | --- |
 | hermes | BLOCKED (credits) [#485](https://github.com/a5c-ai/babysitter/issues/485) | --- | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 | antigravity | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) |
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
@@ -157,7 +159,7 @@ Legend: PASS = link to job, — = not yet tested
 | pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26556074722) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26525404751) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26525418189) |
 | gemini-cli | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26627547476) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26471087782) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26627553011) |
 | hermes | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26686510065) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26687306207) | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 | antigravity | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) |
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
@@ -173,7 +175,7 @@ Legend: PASS = link to job, — = not yet tested
 | pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27058420166/job/79867956146) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27101588258/job/79984454321) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27101589312/job/79985179219) |
 | gemini-cli | --- | --- | --- |
 | hermes | --- | --- | --- |
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 | antigravity | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) |
 | cursor-cli | --- | --- | --- |
 | copilot-cli | --- | --- | --- |
@@ -188,7 +190,7 @@ Legend: PASS = link to job, — = not yet tested
 | pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26433319946) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26525404751) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26523764098) |
 | gemini-cli | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26628264878) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26523749992) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26628256847) |
 | hermes | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26686510065) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26687306207) | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) — FAIL |
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 | antigravity | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) |
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
@@ -205,7 +207,7 @@ Legend: PASS = link to job, — = not yet tested
 | pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26528968037) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26433326230) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26433332150) |
 | gemini-cli | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/27124750166/job/80053722237) | --- | --- |
 | hermes | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26680919757) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26687313819) | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 | antigravity | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) |
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
@@ -220,7 +222,7 @@ Legend: PASS = link to job, — = not yet tested
 | pi | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/27124697623/job/80053584162) | --- | --- |
 | gemini-cli | FAIL | --- | --- |
 | hermes | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/27124697623/job/80053584201) | --- | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 | antigravity | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) |
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
@@ -235,7 +237,7 @@ Legend: PASS = link to job, — = not yet tested
 | pi | BLOCKED (credits) [#485](https://github.com/a5c-ai/babysitter/issues/485) | --- | --- |
 | gemini-cli | --- | --- | --- |
 | hermes | BLOCKED (credits) [#485](https://github.com/a5c-ai/babysitter/issues/485) | --- | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 | antigravity | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) |
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
@@ -250,7 +252,7 @@ Legend: PASS = link to job, — = not yet tested
 | pi | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/27124751684/job/80053765027) | --- | --- |
 | gemini-cli | --- | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27281003740) | --- |
 | hermes | --- | --- | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 | antigravity | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) |
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
@@ -279,7 +281,7 @@ Legend: PASS = link to job, — = not yet tested
 | pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26691420591) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27281003740) | --- |
 | gemini-cli | --- | --- | --- |
 | hermes | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26690175863) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26691846406) | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 | antigravity | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) |
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
@@ -296,7 +298,7 @@ Legend: PASS = link to job, — = not yet tested
 | pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26553082216) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26555490337) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26555491265) |
 | gemini-cli | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/27124750166/job/80053722149) | --- | --- |
 | hermes | --- | --- | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 | antigravity | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) |
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
@@ -311,7 +313,7 @@ Legend: PASS = link to job, — = not yet tested
 | pi | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/27118331741/job/80030403578) | --- | --- |
 | gemini-cli | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/27118331741/job/80030403596) | --- | --- |
 | hermes | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/27118331741/job/80030403572) | --- | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 | antigravity | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) |
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
@@ -326,7 +328,7 @@ Legend: PASS = link to job, — = not yet tested
 | pi | BLOCKED (credits) [#485](https://github.com/a5c-ai/babysitter/issues/485) | --- | --- |
 | gemini-cli | --- | --- | --- |
 | hermes | BLOCKED (credits) [#485](https://github.com/a5c-ai/babysitter/issues/485) | --- | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 | antigravity | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) |
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
@@ -341,7 +343,7 @@ Legend: PASS = link to job, — = not yet tested
 | pi | --- | --- | --- |
 | gemini-cli | --- | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27281003740) | --- |
 | hermes | --- | --- | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 | antigravity | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) |
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
@@ -370,7 +372,7 @@ Legend: PASS = link to job, — = not yet tested
 | pi | --- | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26557892783) | --- |
 | gemini-cli | --- | --- | --- |
 | hermes | --- | --- | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 | antigravity | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) |
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
@@ -387,7 +389,7 @@ Legend: PASS = link to job, — = not yet tested
 | pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27060340429/job/79873024466) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27060340428/job/79873128688) | --- |
 | gemini-cli | --- | --- | --- |
 | hermes | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27060340429/job/79873024459) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27060340428/job/79873128701) | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 | antigravity | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) |
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
@@ -402,7 +404,7 @@ Legend: PASS = link to job, — = not yet tested
 | pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27118341954/job/80030420882) | --- | --- |
 | gemini-cli | --- | --- | --- |
 | hermes | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/27118341954/job/80030420893) | --- | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 | antigravity | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) |
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
@@ -417,7 +419,7 @@ Legend: PASS = link to job, — = not yet tested
 | pi | BLOCKED (credits) [#485](https://github.com/a5c-ai/babysitter/issues/485) | --- | --- |
 | gemini-cli | --- | --- | --- |
 | hermes | BLOCKED (credits) [#485](https://github.com/a5c-ai/babysitter/issues/485) | --- | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 | antigravity | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) |
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
@@ -432,7 +434,7 @@ Legend: PASS = link to job, — = not yet tested
 | pi | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/27124753144/job/80053743145) | --- | --- |
 | gemini-cli | --- | --- | --- |
 | hermes | [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/27124753144/job/80053743120) | --- | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 | antigravity | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) |
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
@@ -448,7 +450,7 @@ Legend: PASS = link to job, — = not yet tested
 | pi | --- | --- | --- |
 | gemini-cli | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27060325048/job/79872986175) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27060325673/job/79872989799) | --- |
 | hermes | --- | --- | --- |
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 | antigravity | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) |
 | cursor-cli | --- | --- | --- |
 | copilot-cli | --- | --- | --- |
@@ -461,7 +463,7 @@ Legend: PASS = link to job, — = not yet tested
 | pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27060333175/job/79873064194) | --- | --- |
 | gemini-cli | --- | --- | --- |
 | hermes | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27060333175/job/79873064183) | --- | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 | antigravity | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) |
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
@@ -478,7 +480,7 @@ Legend: PASS = link to job, — = not yet tested
 | pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26566129598) | --- | --- |
 | gemini-cli | --- | --- | --- |
 | hermes | --- | --- | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 | antigravity | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) |
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
@@ -493,7 +495,7 @@ Legend: PASS = link to job, — = not yet tested
 | pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27124701276/job/80053674467) | --- | --- |
 | gemini-cli | --- | --- | --- |
 | hermes | --- | --- | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 | antigravity | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) |
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
@@ -508,7 +510,7 @@ Legend: PASS = link to job, — = not yet tested
 | pi | BLOCKED (credits) [#485](https://github.com/a5c-ai/babysitter/issues/485) | --- | --- |
 | gemini-cli | --- | --- | --- |
 | hermes | --- | --- | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 | antigravity | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) |
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
@@ -523,7 +525,7 @@ Legend: PASS = link to job, — = not yet tested
 | pi | --- | --- | --- |
 | gemini-cli | --- | --- | --- |
 | hermes | --- | --- | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 | antigravity | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) |
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
@@ -552,7 +554,7 @@ Legend: PASS = link to job, — = not yet tested
 | pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26678278140) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26568891169) | --- |
 | gemini-cli | --- | --- | --- |
 | hermes | --- | --- | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 | antigravity | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) |
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
@@ -569,7 +571,7 @@ Legend: PASS = link to job, — = not yet tested
 | pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26566129598) | --- | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26556082323) |
 | gemini-cli | --- | --- | --- |
 | hermes | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26687319950) | --- | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 | antigravity | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) |
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
@@ -584,7 +586,7 @@ Legend: PASS = link to job, — = not yet tested
 | pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27118343694/job/80030458447) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26567686519) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26567688192) |
 | gemini-cli | --- | --- | --- |
 | hermes | --- | --- | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 | antigravity | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) |
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
@@ -599,7 +601,7 @@ Legend: PASS = link to job, — = not yet tested
 | pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27118344694/job/80030466036) | --- | --- |
 | gemini-cli | --- | --- | --- |
 | hermes | --- | --- | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 | antigravity | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) |
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
@@ -614,7 +616,7 @@ Legend: PASS = link to job, — = not yet tested
 | pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27124754795/job/80053841563) | --- | --- |
 | gemini-cli | --- | --- | --- |
 | hermes | --- | --- | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 | antigravity | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) |
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
@@ -643,7 +645,7 @@ Legend: PASS = link to job, — = not yet tested
 | pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27124754795/job/80053841560) | --- | --- |
 | gemini-cli | --- | --- | --- |
 | hermes | --- | --- | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 | antigravity | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) |
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
@@ -660,7 +662,7 @@ Legend: PASS = link to job, — = not yet tested
 | pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26556899373) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26556903485) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26560617070) |
 | gemini-cli | --- | --- | --- |
 | hermes | --- | --- | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 | antigravity | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) |
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
@@ -675,7 +677,7 @@ Legend: PASS = link to job, — = not yet tested
 | pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27124702910/job/80053595112) | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26567686519) | --- |
 | gemini-cli | --- | --- | --- |
 | hermes | --- | --- | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 | antigravity | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) |
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
@@ -690,7 +692,7 @@ Legend: PASS = link to job, — = not yet tested
 | pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/27124702910/job/80053595169) | --- | --- |
 | gemini-cli | --- | --- | --- |
 | hermes | --- | --- | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 | antigravity | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) |
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
@@ -705,7 +707,7 @@ Legend: PASS = link to job, — = not yet tested
 | pi | --- | --- | --- |
 | gemini-cli | --- | --- | --- |
 | hermes | --- | --- | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 | antigravity | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) |
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
@@ -734,7 +736,7 @@ Legend: PASS = link to job, — = not yet tested
 | pi | [PASS](https://github.com/a5c-ai/babysitter/actions/runs/26559064938) | --- | --- |
 | gemini-cli | --- | --- | --- |
 | hermes | --- | --- | SKIPPED [#468](https://github.com/a5c-ai/babysitter/issues/468) |
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 | antigravity | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) | SKIPPED [#945](https://github.com/a5c-ai/babysitter/issues/945) |
 | cursor-cli | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#562](https://github.com/a5c-ai/babysitter/issues/562) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) |
 | copilot-cli | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587694214) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587696226) | SKIPPED [#560](https://github.com/a5c-ai/babysitter/issues/560) — [FAIL](https://github.com/a5c-ai/babysitter/actions/runs/26587698115) |
@@ -776,7 +778,7 @@ Legend: PASS = link to job, — = not yet tested
 
 | Agent | Ubuntu | macOS | Windows |
 |---|---|---|---|
-| genty | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) | SKIPPED [#936](https://github.com/a5c-ai/babysitter/issues/936) |
+| genty | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) | — (#936 fixed; redispatch) |
 
 ### DeepSeek-V4-Pro (Azure Foundry)
 
