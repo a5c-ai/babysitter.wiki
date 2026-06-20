@@ -1,6 +1,6 @@
 # QA Evidence — Live Stack Test Matrix
 
-Last updated: 2026-06-11
+Last updated: 2026-06-20
 
 > **#936 RESOLVED (2026-06-11).** genty live-stack is fixed at the root across 5 layers: (1) real tool-calling wired into genty-core (`58cc4cc27`), (2) the "Effect failed" JSON-parse spin on the in-process orchestration path (`aa5637b12`+`a39848b6b`), (3) agent non-convergence + the decisive toolless-delegated-worker bug, found via a local Azure repro (`33a59a10e`), (4)/(5) the run now anchors on `<workspace>/.a5c/runs` so completion-proof is discoverable — the genty CLI was eagerly defaulting the runs dir to global, defeating the workspace anchor (`270de90c3`+`fe1aa68f8`). **genty · vanilla NI · gpt-5.5 GREEN on all 3 OSes** ([Ubuntu](https://github.com/a5c-ai/babysitter/actions/runs/27366900253) / [macOS](https://github.com/a5c-ai/babysitter/actions/runs/27372411571) / [Windows](https://github.com/a5c-ai/babysitter/actions/runs/27372413000); all 7 checks pass). Dispatched the other 5 NI models (gpt-5.4-mini, sonnet, gemini-3.5-flash, gemini-3.1-pro, DeepSeek) across all 3 OSes — they all FAIL on the **`file-creation`** check ONLY (orchestration is fine: run-completion + completion-proof + tool-calling all pass; the model emits the content as ~12k-char text but never writes the target file). That is a model-adherence gap, NOT #936 → tracked in [#956](https://github.com/a5c-ai/babysitter/issues/956). genty BI/BP/interactive cells not yet dispatched.
 >
@@ -11,6 +11,13 @@ Last updated: 2026-06-11
 > Verified 2026-06-10 via [run 27259214362](https://github.com/a5c-ai/babysitter/actions/runs/27259214362) (complete): 12 PASS / 11 FAIL. One regression: Vanilla NI · DeepSeek-V4-Pro · pi · Ubuntu flipped PASS→FAIL — reproducible (failed 2×, ~3 min; SIGTERM/timeout with tool calls returning "(no output)"; NI-mode-specific, BI passes) → tracked in [#954](https://github.com/a5c-ai/babysitter/issues/954). All other failures were known-skipped genty (#936) / antigravity (#945). The late-finishing PASS cells (hermes/gpt-5.5 + pi/DeepSeek-V4-Pro, bp/create interactive) are untracked combos (matrix tracks hermes+DeepSeek for BP/Create; hermes Windows SKIPs are #856 ConPTY) — no cell change. Credit cells await Anthropic billing (#485).
 
 Legend: PASS = link to job, — = not yet tested
+
+> **Published live-stack GREEN (2026-06-20).** The matrix below tracks the **source-build** workflow (`live-stack.yml`). Separately, the **published** workflow (`live-stack-published.yml`) — which installs the real npm-published packages + documented marketplace plugin — is now fully green for the gpt-5.5 vanilla-NI lanes on Ubuntu ([run 27870032695](https://github.com/a5c-ai/babysitter/actions/runs/27870032695), all jobs success): **claude-code · codex · pi** Published vanilla-NI PASS, plus **Documented Install (claude-code + codex)** PASS (the #960 documented `plugin marketplace add … @staging` install + hook-load). Root-cause fixes landed this round:
+> - **#960** native plugin install — removed a fabricated `BeforePromptBuild` claude hook key that broke hook load (`066218fc5`); claude `@<channel>` ref + codex `url`-source schema. documented_install verifies it every run.
+> - **claude harness-CLI install** flaky (~3/4 red) — `@anthropic-ai/claude-code` postinstall `spawn sh ENOENT` → half-installed → launch fails. Fix: `NPM_CONFIG_SCRIPT_SHELL=/bin/bash` + guaranteed system PATH for the install subprocess (`d4df91fc7`), plus install-resilience + non-fatal-install + install-check-trusts-model-reached.
+> - **pi harness-CLI install** — catalog node `pi:0-78-1` mis-set to `install:github-release` (empty target); corrected to `install:npm` + `@earendil-works/pi-coding-agent` (`260347880`).
+> - **CI signal** — empty interactive/BP matrices now skip instead of failing the run (`b362bbfbd`).
+> Broader published lanes (BP install mode, bridged/interactive, macOS/Windows) dispatched 2026-06-20 — results pending.
 
 ## Vanilla Non-Interactive (NI)
 
