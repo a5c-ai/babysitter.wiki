@@ -17,7 +17,7 @@ Legend: PASS = link to job, — = not yet tested
 > - **claude harness-CLI install** flaky (~3/4 red) — `@anthropic-ai/claude-code` postinstall `spawn sh ENOENT` → half-installed → launch fails. Fix: `NPM_CONFIG_SCRIPT_SHELL=/bin/bash` + guaranteed system PATH for the install subprocess (`d4df91fc7`), plus install-resilience + non-fatal-install + install-check-trusts-model-reached.
 > - **pi harness-CLI install** — catalog node `pi:0-78-1` mis-set to `install:github-release` (empty target); corrected to `install:npm` + `@earendil-works/pi-coding-agent` (`260347880`).
 > - **CI signal** — empty interactive/BP matrices now skip instead of failing the run (`b362bbfbd`).
-> Broader published lanes (BP install mode, bridged/interactive, macOS/Windows) dispatched 2026-06-20 — results pending.
+> Broader published lanes (2026-06-20) surfaced two **separate, pre-existing** blockers (not the harness-CLI install fixed above): (a) **macOS** — every job (incl. documented_install) dies at vitest startup with `Cannot find module '@rolldown/binding-darwin-arm64'` (vitest-4 rolldown native binding missing on macOS arm64; npm optional-deps bug [#4828](https://github.com/npm/cli/issues/4828)) — a CI-tooling gap, says nothing about the published install; (b) **BP/predefined claude-code interactive (Ubuntu)** — fails at the BP setup command `babysitter harness:install-plugin claude-code` (distinct from `adapters install`; error not yet surfaced). documented_install (claude+codex) still PASS on Ubuntu in the BP run.
 
 ## Vanilla Non-Interactive (NI)
 
